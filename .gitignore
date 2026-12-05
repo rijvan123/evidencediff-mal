@@ -1,0 +1,13 @@
+# Project : EvidenceDiff-Mal: Diffusion-Based Generative Forensic Reconstruction for Incomplete and Anti-Forensic Malware Evidence
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/evidencediff-mal
+# Archive : https://doi.org/10.5281/zenodo.XXXXXXX
+# Licence : MIT — Copyright (c) 2026 Rijvan Beg
+__pycache__/
+*.pyc
+data/raw/
+data/proc/
+data/secret/
+runs/
+*.pt

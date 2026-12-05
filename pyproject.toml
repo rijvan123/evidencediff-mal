@@ -1,0 +1,28 @@
+# Project : EvidenceDiff-Mal: Diffusion-Based Generative Forensic Reconstruction for Incomplete and Anti-Forensic Malware Evidence
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/evidencediff-mal
+# Archive : https://doi.org/10.5281/zenodo.24864945
+# Licence : MIT — Copyright (c) 2026 Rijvan Beg
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidencediff_mal"
+version = "1.0.0"
+description = "EvidenceDiff-Mal: Diffusion-Based Generative Forensic Reconstruction for Incomplete and Anti-Forensic Malware Evidence"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Rijvan Beg", email = "rijvan.beg@gmail.com"}]
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "torch", "lightgbm", "xgboost", "shap", "cryptography",
+                "PyYAML", "matplotlib"]
+
+[project.urls]
+Repository = "https://github.com/rijvan123/evidencediff-mal"
+Archive = "https://doi.org/10.5281/zenodo.24864945"
+
+[tool.setuptools.packages.find]
+where = ["src"]

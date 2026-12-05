@@ -1,0 +1,17 @@
+# EvidenceDiff-Mal: Diffusion-Based Generative Forensic Reconstruction for Incomplete and Anti-Forensic Malware Evidence
+# Author: Rijvan Beg <rijvan.beg@gmail.com> · https://github.com/rijvan123/evidencediff-mal · MIT licence
+# Versions pinned from the S4 environment (Python 3.13.18, Ubuntu 24.04, 2 vCPUs, 7.8 GB RAM, no GPU).
+# Install: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.15.0+cpu
+lightgbm==4.7.0
+xgboost==3.4.1
+shap==0.54.1
+sympy==1.14.0
+PyYAML==6.0.3
+matplotlib==3.11.2
+cryptography==50.0.1
+python-docx==1.2.0
