@@ -1,0 +1,139 @@
+descriptor,iid,year,evidence_destroying_label,techniques_v20_1,proofs_found,replay_plans,detail
+datasets/apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,ab38a16799415e5c,2026,False,,2,1,T1685.005/security: replayable (15971 events on the destroyed side; command in sysmon:1: wevtutil  cl Security) | T1685.005/system: not replayable (0 events on the destroyed side; command in sysmon:1: wevtutil  cl System)
+datasets/attack_techniques/T1003/wdigest_enable/wdigest_enable.yml,e72d3b63461a159b,2021,False,T1003,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1036/system_process_running_unexpected_location/system_process_running_unexpected_location_old.yml,851078fc14a8cbb7,2022,False,T1036,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1036/write_to_recycle_bin/write_to_recycle_bin.yml,21d17618a837bd2d,2020,False,T1036,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1053.005/taskschedule/taskschedule.yml,5acbdd8e9430e9d9,2022,False,T1053.005,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1059.001/obfuscated_powershell/obfuscated_powershell.yml,d5d3bf097e7d24a5,2021,False,T1059.001,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1059.003/delete_pwh_history/delete_pwh_history_old.yml,657cd234d2d6b457,2025,False,T1059.003,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.001/atomic_red_team/atomic_red_team.yml,fd7e2becf93276d3,2020,True,T1685.005,3,0,"T1685.005/powershell: not replayable (0 events on the destroyed side; command in sysmon:1: Clear-EventLog -LogName $_ }
+Get-EventLog -list} ) | T1685.005/security: not replayable (0 events on the destroyed side; command in sysmon:1: Clear-EventLog -LogName $_ }
+Get-EventLog -list} ) | T1685.005/system: not replayable (0 events on the destroyed side; command in sysmon:1: wevtutil cl System)"
+datasets/attack_techniques/T1070.001/suspicious_event_log_service_behavior/data.yml,,2025,True,T1685.005,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.001/suspicious_kerberos_service_ticket_request/data.yml,c9bd03a1c6972bd1,2025,True,T1685.005,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.001/windows_event_log_cleared/data.yml,a617b2c75ca343ea,2026,True,T1685.005,2,0,T1685.005/security: not replayable (0 events on the destroyed side; event security:1102) | T1685.005/system: not replayable (0 events on the destroyed side; event system:104)
+datasets/attack_techniques/T1070.001/windows_pwh_log_cleared/windows_pwh_log_cleared_old.yml,86733a02f8ad4b00,2024,True,T1685.005,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.003/ConsoleHost_History_deletion/ConsoleHost_History_deletion_old.yml,128f49e2e3caac87,2025,True,T1070.003,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.004/automatic_file_deleted/automatic_file_deleted.yml,f0ffa2da90d80c5f,2025,True,T1070.004,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.004/bmc_file_deleted/bmc_file_deleted.yml,7dcb657a198d1d81,2025,True,T1070.004,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.004/cipher/cipher_old.yml,ecf56ca2a4cdbf9b,2021,True,T1070.004,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.004/rdp_deletion/rdp_deletion.yml,738fc60b220589c5,2025,True,T1070.004,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.004/terminal_server_reg_deleted/terminal_server_reg_deleted.yml,8e33cf2844d63538,2025,True,T1070.004,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070.005/atomic_red_team/atomic_red_team.yml,e55f380e8a8bac77,2020,True,T1070.005,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070/atomic_red_team/atomic_red_team.yml,a8114bd5de278ef8,2020,True,T1070,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070/esxi_system_clock_manipulation/esxi_system_clock_manipulation.yml,,2025,True,T1070,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070/fsutil_file_zero/fsutil_file_zero.yml,5d42b0eca85ba974,2021,True,T1070,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070/illegal_log_deletion/illegal_log_deletion_old.yml,668ff034f3e295eb,2021,True,T1070,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070/osquery_log_removal/osquery.yml,,2026,True,T1070,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070/remove_windows_security_event_log/remove_windows_security_event_log.yml,,2024,True,T1070,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1070/rmdir_delete_files_and_dir/rmdir_delete_files_and_dir_old.yml,9adfdcf5b85c6407,2023,True,T1070,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1087.002/blackmatter_schcache/blackmatter_schcache.yml,604219a2a57585dc,2021,False,T1087.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1110.003/purplesharp_remote_spray_xml/purplesharp_remote_spray_xml.yml,55fc83333ae77701,2022,False,T1110.003,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1112/minint_reg/minint_reg.yml,450494483e18bf1d,2021,False,T1112,4,0,T1685.001/powershell: not replayable (0 events on the destroyed side; command in sysmon:1: \Control\MiniNt (takes effect after a restart; none recorded)) | T1685.001/security: not replayable (0 events on the destroyed side; command in sysmon:1: \Control\MiniNt (takes effect after a restart; none recorded)) | T1685.001/sysmon: not replayable (0 events on the destroyed side; command in sysmon:1: \Control\MiniNt (takes effect after a restart; none recorded)) | T1685.001/system: not replayable (0 events on the destroyed side; command in sysmon:1: \Control\MiniNt (takes effect after a restart; none recorded))
+datasets/attack_techniques/T1112/ransomware_disable_reg/ransomware_disable_reg.yml,bb7773659dbec6c1,2022,False,T1112,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1127/atomic_red_team/atomic_red_team.yml,ce1826524f15b09c,2021,False,T1127,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1127/etw_disable/etw_disable.yml,1d6ee40e5177ab40,2021,False,T1127,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1204/rare_executables/rare_executables.yml,2208cd444a56fccd,2024,False,T1204,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1497.003/ping_sleep/ping_sleep.yml,007085aafb0ab921,2022,False,T1497.003,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1546.001/txtfile_reg/txtfile_reg.yml,5bac2a916b331457,2021,False,T1546.001,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1546.002/scrnsave_reg/scrnsave_reg.yml,4d5df222d217569f,2021,False,T1546.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1546.015/uac_colorui/uac_colorui.yml,3a6ee8dc36d70b20,2021,False,T1546.015,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1547.012/print_reg/print_reg.yml,4f9bc3b2336a5d6f,2021,False,T1547.012,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1547.012/printnightmare/printnightmare.yml,04a6496e68b8ae0e,2021,False,T1547.012,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1548.002/slui/slui.yml,853a57bfec9ab3d7,2021,False,T1548.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1548/uac_bypass/uac_bypass.yml,6a35813dda796ebc,2021,False,T1548,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1552.002/autoadminlogon/autoadminlogon.yml,fe3aad0ba28b78d8,2021,False,T1552.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/atomic_red_team/atomic_red_team.yml,4cb5676f8ad1a9b4,2020,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/cisco_secure_endpoint_tampering/cisco_secure_endpoint_tampering_old.yml,3ac25cc9c36071b6,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/defender_exclusion_defender_operational_wineventlog/defender_exclusion_defender_operational_wineventlog_old.yml,,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/defender_exclusion_powershell/defender_exclusion_powershell_old.yml,bba439ab98df3fa6,2021,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/defender_exclusion_sysmon/defender_exclusion_sysmon.yml,a12fb59fe09bdc94,2021,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/delete_win_defender_context_menu/delete_win_defender_context_menu.yml,8a945425c513d74d,2022,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/disable-windows-security-defender-features/disable-windows-security-defender-features.yml,11940bfa727a3bfa,2024,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/disable_defender_asr_or_threats/disable_defender_asr_or_threats.yml,e1a1e893d32efcca,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/disable_defender_logging/disable_defender_logging.yml,d342e7ca78498811,2022,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/disable_defender_operational_wineventlog/disable_defender_operational_wineventlog_old.yml,,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/disable_gpo/disable_gpo.yml,93d26c66f5922ca9,2023,True,T1685,1,0,T1685.001/security: not replayable (0 events on the destroyed side; event security:4719)
+datasets/attack_techniques/T1562.001/hotkey_disabled_hidden_user/data.yml,a669a6bbe8339cc7,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/mpcmdrun_remove/mpcmdrun_remove.yml,a9c97093e9b81770,2026,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/powershell_windows_defender_exclusion_commands/data.yml,c903e3a723fd2d46,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/pwh_defender_disabling/pwh_defender_disabling.yml,4cab2009ad7f6e19,2021,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/rmdir_defender_pwsh/rmdir_defender_pwsh_old.yml,33e89dbd320fd1f6,2022,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/sc_service_start_disabled/sc_service_start_disabled.yml,1aefef3bba380ce3,2020,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/snapattack/snapattack.yml,1c2b05d435a14a57,2026,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/taskkill/taskkill_old.yml,ff6a715555228e07,2023,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/taskkill_browser/taskkill_browser_old.yml,c6f63fe31cc3baef,2024,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/unload_sysmon/unload_sysmon.yml,68ed3dd50c9d52e4,2022,True,T1685,1,1,T1685/sysmon: replayable (1 events on the destroyed side; command in sysmon:1: fltmc.exe unload SysmonDrv)
+datasets/attack_techniques/T1562.001/win_app_defender_disabling/data.yml,e7869c89ef0f80e8,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/win_defend_service_stop/win_defend_service_stop.yml,54a4dd3e462ad960,2020,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.001/windows_excessive_disabled_services_event/data.yml,b2e7da242f34e440,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.002/auditpol_tampering/auditpol_tampering.yml,d75757d6ef4bd5ee,2025,True,T1685.001,1,0,T1685.001/security: not replayable (0 events on the destroyed side; command in sysmon:1: auditpol  /clear)
+datasets/attack_techniques/T1562.002/eventlog_sddl_tampering/eventlog_sddl_tampering.yml,ea5846ce9dbcaa06,2024,True,T1685.001,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.003/esxi_audit_tampering/esxi_audit_tampering.yml,,2025,True,T1690,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.003/esxi_loghost_config_tampering/esxi_loghost_config_tampering.yml,,2025,True,T1690,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.003/esxi_syslog_config/esxi_syslog_config.yml,,2025,True,T1690,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.006/dotnet_etw_bypass/dotnet_etw_bypass_old.yml,1297fb66bee2a809,2024,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.008/aws_bedrock_delete_guardrails/aws_bedrock_delete_guardrails_old.yml,,2025,True,T1685.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.008/aws_bedrock_delete_model_invocation_logging/aws_bedrock_delete_model_invocation_logging_old.yml,,2025,True,T1685.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.008/aws_delete_security_services/aws_delete_security_services.yml,,2022,True,T1685.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.008/delete_cloudwatch_log_group/delete_cloudwatch_log_group.yml,,2022,True,T1685.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.008/o365_advanced_audit_disabled/o365_advanced_audit_disabled.yml,,2023,True,T1685.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.008/put_bucketlifecycle/put_bucketlifecycle.yml,,2022,True,T1685.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.008/stop_delete_cloudtrail/stop_delete_cloudtrail.yml,,2022,True,T1685.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.008/update_cloudtrail/update_cloudtrail.yml,,2022,True,T1685.002,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.012/auditd_daemon_end/auditd_daemon_end_old.yml,,2025,True,T1685.004,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562.012/auditd_daemon_type/auditd_daemon_type.yml,,2025,True,T1685.004,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562/applocker/applocker_old.yml,,2024,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562/azuread_disable_blockconsent_for_riskapps/azuread_disable_blockconsent_for_riskapps.yml,,2023,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562/disable_linux_firewall/disable_linux_firewall_old.yml,,2024,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562/esxi_encryption_modified/esxi_encryption_modified.yml,,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562/esxi_lockdown_disabled/esxi_lockdown_disabled.yml,,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562/esxi_vib_acceptance_level_tampering/esxi_vib_acceptance_level_tampering.yml,,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562/o365_disable_blockconsent_for_riskapps/o365_disable_blockconsent_for_riskapps.yml,,2023,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1562/snapattack/snapattack.yml,d5cc4b3478469fd3,2026,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1566.001/datasets2/data.yml,6c0782c617884725,2025,False,T1566.001,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1566.001/office_doc_abuses_rels/office_doc_abuses_rels.yml,447f9b99f4a0efc7,2023,False,T1566.001,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1566.001/onenote_spear_phishing/onenote_spear_phishing.yml,5961b1517ce6e3ea,2023,False,T1566.001,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1595/attacker_scan_tools/attacker_scan_tools.yml,074837fbbc42aff7,2021,False,T1595,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1685/edr_silencer/edrsilencer.yml,2735f38e6535070e,2026,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/T1685/user_binary_terminated_taskkill/user_binary_terminated_taskkill.yml,2386ddcb154839c6,2026,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/attack_techniques/t1547.014/active_setup_stubpath/active_setup_stubpath.yml,6e0ff9a7f119b09a,2021,False,T1547.014,0,0,no event-level proof of a log-destroying action
+datasets/cisco_asa/arcane_door/cisco_asa.yml,,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/cisco_asa/generic/cisco_asa_generic_logs.yml,,2025,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/cisco_secure_access/dns/dns.yml,,2026,True,T1685,0,0,no event-level proof of a log-destroying action
+datasets/malware/agent_tesla/agent_tesla_tor_dns_query/agent_tesla_tor_dns_query.yml,b9e0ad151f0b68f0,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/azorult/azorult.yml,ed704ae60315fcdf,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/brute_ratel/iso_version_dll_campaign/iso_version_dll_campaign.yml,fd58af3912b0fc58,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/chaos_ransomware/chaos_ransomware.yml,6c00a0164df332cf,2023,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/chaos_ransomware/spread_in_root_drives/spread_in_root_drives.yml,853d295b96579761,2023,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/clop/clop_b/clop_b.yml,f6cf0ab21c065fbc,2021,False,,4,1,"T1685.005/powershell: not replayable (0 events on the destroyed side; command in sysmon:1: wevtutil.exe cl ""%%1) | T1685.005/security: not replayable (0 events on the destroyed side; command in sysmon:1: wevtutil.exe cl ""%%1) | T1685.005/sysmon: replayable (30036 events on the destroyed side; command in sysmon:1: wevtutil.exe cl ""%%1) | T1685.005/system: not replayable (0 events on the destroyed side; command in sysmon:1: wevtutil.exe cl ""%%1)"
+datasets/malware/doublezero_wiper/doublezero_wiper.yml,a52955b8f0b844d3,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/fin7/fin7_js_2/fin7_js_2.yml,f06cbb2ac96433bd,2021,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/fin7/fin7_macro_js_1/fin7_macro_js_1.yml,1af88459346f0fc5,2021,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/fin7/jssloader/jssloader.yml,150d4fcd593f5db5,2021,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/hermetic_wiper/hermetic_wiper.yml,001803dbe8d2538b,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/icedid/disable_av/disable_av.yml,4adbfa3d8bc8c2e0,2021,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/icedid/inf_icedid/inf_icedid.yml,97d603908abdc756,2021,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/icedid/phish_icedid/phish_icedid.yml,8046613a9f269383,2021,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/icedid/simulated_icedid/simulated_icedid.yml,47497bf0b9d4f52a,2021,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/industroyer2/industroyer2.yml,22deb3014f573a0a,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/lockbit_ransomware/lockbit_ransomware.yml,a9b0e7dcad09c703,2023,False,,4,0,T1685.001/powershell: not replayable (0 events on the destroyed side; command in sysmon:13: \Services\EventLog\Start (takes effect after a restart; none recorded)) | T1685.001/security: not replayable (0 events on the destroyed side; command in sysmon:13: \Services\EventLog\Start (takes effect after a restart; none recorded)) | T1685.001/sysmon: not replayable (0 events on the destroyed side; command in sysmon:13: \Services\EventLog\Start (takes effect after a restart; none recorded)) | T1685.001/system: not replayable (0 events on the destroyed side; command in sysmon:13: \Services\EventLog\Start (takes effect after a restart; none recorded))
+datasets/malware/olympic_destroyer/olympic_destroyer.yml,33f7123b3a4a5c6e,2022,False,,6,0,T1685.001/powershell: not replayable (0 events on the destroyed side; command in sysmon:13: \Services\EventLog\Start (takes effect after a restart; none recorded)) | T1685.001/security: not replayable (0 events on the destroyed side; command in sysmon:13: \Services\EventLog\Start (takes effect after a restart; none recorded)) | T1685.001/sysmon: not replayable (0 events on the destroyed side; command in sysmon:13: \Services\EventLog\Start (takes effect after a restart; none recorded)) | T1685.001/system: not replayable (0 events on the destroyed side; command in sysmon:13: \Services\EventLog\Start (takes effect after a restart; none recorded)) | T1685.005/security: not replayable (0 events on the destroyed side; command in sysmon:1: wevtutil.exe cl Security) | T1685.005/system: not replayable (0 events on the destroyed side; command in sysmon:1: wevtutil.exe cl System)
+datasets/malware/prestige_ransomware/prestige_ransomware.yml,079952d99ac55021,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/qakbot/qakbot.yml,a239cdd134d78db8,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/qakbot/qbot2/qbot2.yml,9bcb45503758af5b,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/qakbot/qbot_3/qbot_3.yml,4070f0d28842b31d,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/ransomware_ttp/data1/data.yml,2759445d480cedda,2025,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/redline/chrome_local_state_simulate_access/chrome_local_state_simulate_access_old.yml,72ce7c83c95c2742,2023,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/remcos/remcos_agent/remcos_agent.yml,91dbfbedd18f7d16,2021,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/remcos/remcos_registry/remcos_registry.yml,879687640a6424ed,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/revil/inf1/data.yml,31edcb42f511b36c,2025,False,,1,1,T1685/sysmon: replayable (20879 events on the destroyed side; command in sysmon:1: Sysmon64.exe  -u)
+datasets/malware/swift_slicer/swift_slicer.yml,a3c65df669dacfb1,2023,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/trickbot/spear_phish/spear_phish.yml,3677249fccc19113,2021,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/winpeas/winpeas.yml,1535687c0de2d52d,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/winpeas/winpeas_search_private_key/winpeas_search_private_key.yml,9842571071f79c7b,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/winpeas/winpeas_search_pwd_db/winpeas_search_pwd_db.yml,e1d73340aa18642f,2022,False,,0,0,no event-level proof of a log-destroying action
+datasets/malware/winter-vivern/scheduledtask/scheduledtask.yml,a4de9728bd362107,2023,False,,0,0,no event-level proof of a log-destroying action
+datasets/suspicious_behaviour/certutil_exe_certificate_extraction/certutil_exe_certificate_extraction_old.yml,d46957250c13e588,2020,False,,0,0,no event-level proof of a log-destroying action
+datasets/suspicious_behaviour/first_time_windows_service/first_time_windows_service_old.yml,b9896519fde4997a,2020,False,,0,0,no event-level proof of a log-destroying action
+datasets/suspicious_behaviour/local_llms/suspicious_local_llm_frameworks.yml,183f906967391a44,2025,False,,0,0,no event-level proof of a log-destroying action

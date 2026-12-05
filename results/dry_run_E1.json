@@ -1,0 +1,1033 @@
+{
+ "modality": "E1",
+ "K": 10,
+ "S": 50,
+ "epochs": 20,
+ "alpha": 0.1,
+ "phi": 0.05,
+ "delta": 0.1,
+ "note": "dry run on a 5% time-stratified subset: checks the pipeline and its cost; not results",
+ "subset": {
+  "fit_rows": 804,
+  "calibration_rows": 245,
+  "test_rows": 144,
+  "strata": "incidents sampled per descriptor year (at least one per year)"
+ },
+ "downstream": {
+  "metric": "macro ROC-AUC (tactics, incident level)",
+  "fit_seconds": 0.27
+ },
+ "parameters": {
+  "EvidenceDiff-Mal": 1068441
+ },
+ "epoch_seconds": {
+  "EvidenceDiff-Mal": 0.03,
+  "DAE": 0.017,
+  "GAIN": 0.015,
+  "MIWAE": 0.109,
+  "not-MIWAE": 0.128
+ },
+ "epoch_seconds_per_1000_records": {
+  "EvidenceDiff-Mal": 0.0373,
+  "DAE": 0.0207,
+  "GAIN": 0.0182,
+  "MIWAE": 0.1358,
+  "not-MIWAE": 0.1589
+ },
+ "classical_fit_seconds": 2.38,
+ "complete_evidence_metric": NaN,
+ "families": {
+  "mcar_cell": {
+   "imposed_cell_share": 0.49588477366255146,
+   "tampered_cells": 0,
+   "metric_complete": NaN,
+   "metric_floor": NaN,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 0.7806161046028137,
+     "mae": 0.5645601153373718,
+     "n_cells": 1928,
+     "crps": 0.38915838845775347,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.53
+    },
+    "DAE": {
+     "nrmse": 0.6833128929138184,
+     "mae": 0.4380547106266022,
+     "n_cells": 1928,
+     "crps": 0.424793797382476,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "GAIN": {
+     "nrmse": 0.6520519256591797,
+     "mae": 0.434234082698822,
+     "n_cells": 1928,
+     "crps": 0.36010115615072713,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "MIWAE": {
+     "nrmse": 0.8143227100372314,
+     "mae": 0.4795660972595215,
+     "n_cells": 1928,
+     "crps": 0.3858369386395993,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "not-MIWAE": {
+     "nrmse": 0.8210015892982483,
+     "mae": 0.48470744490623474,
+     "n_cells": 1928,
+     "crps": 0.3959879486264682,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "Mean": {
+     "nrmse": 0.7201144099235535,
+     "mae": 0.4458770155906677,
+     "n_cells": 1928,
+     "crps": 0.4458770148515995,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "Median": {
+     "nrmse": 0.8118923306465149,
+     "mae": 0.3756887912750244,
+     "n_cells": 1928,
+     "crps": 0.375688793160856,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "kNN": {
+     "nrmse": 0.5363474488258362,
+     "mae": 0.2091532051563263,
+     "n_cells": 1928,
+     "crps": 0.20915319607206678,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.07
+    },
+    "MICE": {
+     "nrmse": 0.5179658532142639,
+     "mae": 0.30963438749313354,
+     "n_cells": 1928,
+     "crps": 0.2526414950368183,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 7.92
+    },
+    "MissForest": {
+     "nrmse": 0.5138942003250122,
+     "mae": 0.2811880111694336,
+     "n_cells": 1928,
+     "crps": 0.2811880113723151,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.11
+    },
+    "LOCF": {
+     "nrmse": 0.932993471622467,
+     "mae": 0.4518307149410248,
+     "n_cells": 1928,
+     "crps": 0.4518307409987348,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.01
+    },
+    "Linear interpolation": {
+     "nrmse": 0.8836167454719543,
+     "mae": 0.46636727452278137,
+     "n_cells": 1928,
+     "crps": 0.46636729839323593,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    }
+   },
+   "conformal": {
+    "coverage": 0.9196058091286307,
+    "width": 2.538496255874634,
+    "nominal": 0.9,
+    "groups": 74
+   },
+   "ledger_entry": "6f0774d886acfddf83dd1951d4ff6a180a34fa8d52913029c17ce91bdabf6109"
+  },
+  "mar_group": {
+   "imposed_cell_share": 0.31790123456790126,
+   "tampered_cells": 0,
+   "metric_complete": NaN,
+   "metric_floor": NaN,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 0.750500500202179,
+     "mae": 0.5123229622840881,
+     "n_cells": 1236,
+     "crps": 0.3619901742038017,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.55
+    },
+    "DAE": {
+     "nrmse": 0.5795167684555054,
+     "mae": 0.3688807785511017,
+     "n_cells": 1236,
+     "crps": 0.35619249288246785,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "GAIN": {
+     "nrmse": 0.5647390484809875,
+     "mae": 0.3530435562133789,
+     "n_cells": 1236,
+     "crps": 0.2918499477398522,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "MIWAE": {
+     "nrmse": 0.7264136075973511,
+     "mae": 0.36039769649505615,
+     "n_cells": 1236,
+     "crps": 0.29361950205296633,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "not-MIWAE": {
+     "nrmse": 0.7551593780517578,
+     "mae": 0.35055384039878845,
+     "n_cells": 1236,
+     "crps": 0.29025020348517905,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "Mean": {
+     "nrmse": 0.6354175806045532,
+     "mae": 0.35944634675979614,
+     "n_cells": 1236,
+     "crps": 0.3594463292108457,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "Median": {
+     "nrmse": 0.6662836670875549,
+     "mae": 0.24651524424552917,
+     "n_cells": 1236,
+     "crps": 0.2465152411109807,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "kNN": {
+     "nrmse": 0.5841104388237,
+     "mae": 0.21508856117725372,
+     "n_cells": 1236,
+     "crps": 0.2150885641731587,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.07
+    },
+    "MICE": {
+     "nrmse": 0.49268609285354614,
+     "mae": 0.25931209325790405,
+     "n_cells": 1236,
+     "crps": 0.21242609168642546,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 7.84
+    },
+    "MissForest": {
+     "nrmse": 0.45271599292755127,
+     "mae": 0.20721890032291412,
+     "n_cells": 1236,
+     "crps": 0.207218895464364,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.1
+    },
+    "LOCF": {
+     "nrmse": 3.246263027191162,
+     "mae": 0.5079847574234009,
+     "n_cells": 1236,
+     "crps": 0.5079847608955161,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.01
+    },
+    "Linear interpolation": {
+     "nrmse": 2.360560655593872,
+     "mae": 0.4291709363460541,
+     "n_cells": 1236,
+     "crps": 0.4291709229398314,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    }
+   },
+   "conformal": {
+    "coverage": 0.901294498381877,
+    "width": 2.483619213104248,
+    "nominal": 0.9,
+    "groups": 74
+   },
+   "ledger_entry": "b16bd03ee497b12772da60ba1efe430faf8660794aa2d2934baf10011f848b99"
+  },
+  "mnar_group": {
+   "imposed_cell_share": 0.49176954732510286,
+   "tampered_cells": 0,
+   "metric_complete": NaN,
+   "metric_floor": NaN,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 1.7971787452697754,
+     "mae": 0.7971471548080444,
+     "n_cells": 1912,
+     "crps": 0.5868842169844284,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.58
+    },
+    "DAE": {
+     "nrmse": 1.6242477893829346,
+     "mae": 0.5014751553535461,
+     "n_cells": 1912,
+     "crps": 0.48992037987206005,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "GAIN": {
+     "nrmse": 1.657452940940857,
+     "mae": 0.5700878500938416,
+     "n_cells": 1912,
+     "crps": 0.4877567547926666,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "MIWAE": {
+     "nrmse": 1.6399177312850952,
+     "mae": 0.47494953870773315,
+     "n_cells": 1912,
+     "crps": 0.39686671088359426,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "not-MIWAE": {
+     "nrmse": 1.6928739547729492,
+     "mae": 0.4874940514564514,
+     "n_cells": 1912,
+     "crps": 0.41367209342498423,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "Mean": {
+     "nrmse": 1.6236759424209595,
+     "mae": 0.48729613423347473,
+     "n_cells": 1912,
+     "crps": 0.48729613396752175,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "Median": {
+     "nrmse": 1.6397733688354492,
+     "mae": 0.37231311202049255,
+     "n_cells": 1912,
+     "crps": 0.37231312602929867,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "kNN": {
+     "nrmse": 1.6164398193359375,
+     "mae": 0.3542676866054535,
+     "n_cells": 1912,
+     "crps": 0.35426766590203573,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.08
+    },
+    "MICE": {
+     "nrmse": 1.5940269231796265,
+     "mae": 0.45516303181648254,
+     "n_cells": 1912,
+     "crps": 0.39361940688524605,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 8.04
+    },
+    "MissForest": {
+     "nrmse": 1.612593412399292,
+     "mae": 0.42257386445999146,
+     "n_cells": 1912,
+     "crps": 0.422573871748857,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.1
+    },
+    "LOCF": {
+     "nrmse": 1.7791551351547241,
+     "mae": 0.5630630850791931,
+     "n_cells": 1912,
+     "crps": 0.5630630821878068,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.01
+    },
+    "Linear interpolation": {
+     "nrmse": 1.7733246088027954,
+     "mae": 0.5738781690597534,
+     "n_cells": 1912,
+     "crps": 0.5738781186748124,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    }
+   },
+   "conformal": {
+    "coverage": 0.9178870292887029,
+    "width": 3.707942008972168,
+    "nominal": 0.9,
+    "groups": 74
+   },
+   "ledger_entry": "f920fa92b2845d6ceab6ca206bd2d6fa9246ee25434a266080d44ec70fb75f29"
+  },
+  "T1685.005": {
+   "imposed_cell_share": 0.5069444444444444,
+   "tampered_cells": 0,
+   "metric_complete": NaN,
+   "metric_floor": NaN,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 1.6444975137710571,
+     "mae": 0.6272099018096924,
+     "n_cells": 1971,
+     "crps": 0.45395469890058976,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.55
+    },
+    "DAE": {
+     "nrmse": 1.623822808265686,
+     "mae": 0.544327437877655,
+     "n_cells": 1971,
+     "crps": 0.5389121600880977,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "GAIN": {
+     "nrmse": 1.6404985189437866,
+     "mae": 0.6114996671676636,
+     "n_cells": 1971,
+     "crps": 0.5199198523037699,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "MIWAE": {
+     "nrmse": 1.6447970867156982,
+     "mae": 0.5187510251998901,
+     "n_cells": 1971,
+     "crps": 0.42651949137279865,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.01
+    },
+    "not-MIWAE": {
+     "nrmse": 1.6802188158035278,
+     "mae": 0.5031002163887024,
+     "n_cells": 1971,
+     "crps": 0.4206800073357697,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "Mean": {
+     "nrmse": 1.6158467531204224,
+     "mae": 0.5052814483642578,
+     "n_cells": 1971,
+     "crps": 0.5052814446087267,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "Median": {
+     "nrmse": 1.6597554683685303,
+     "mae": 0.4302137494087219,
+     "n_cells": 1971,
+     "crps": 0.4302137293628422,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "kNN": {
+     "nrmse": 1.6158467531204224,
+     "mae": 0.5052814483642578,
+     "n_cells": 1971,
+     "crps": 0.5052814668423403,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.06
+    },
+    "MICE": {
+     "nrmse": 1.6113982200622559,
+     "mae": 0.5357173681259155,
+     "n_cells": 1971,
+     "crps": 0.4619575053787589,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 7.96
+    },
+    "MissForest": {
+     "nrmse": 1.630747675895691,
+     "mae": 0.5155965685844421,
+     "n_cells": 1971,
+     "crps": 0.5155965567073624,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.11
+    },
+    "LOCF": {
+     "nrmse": 1.6664046049118042,
+     "mae": 0.4169076979160309,
+     "n_cells": 1971,
+     "crps": 0.4169077344582747,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.01
+    },
+    "Linear interpolation": {
+     "nrmse": 1.6664046049118042,
+     "mae": 0.4169076979160309,
+     "n_cells": 1971,
+     "crps": 0.4169077344582747,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    }
+   },
+   "conformal": {
+    "coverage": 0.9041095890410958,
+    "width": 2.4821860790252686,
+    "nominal": 0.9,
+    "groups": 63
+   },
+   "ledger_entry": "2174f9ea9b1561f678d4d7dec6681a5553cd690ca2cfd0f9fed990ffd3fe1498"
+  },
+  "T1685": {
+   "imposed_cell_share": 0.5069444444444444,
+   "tampered_cells": 0,
+   "metric_complete": NaN,
+   "metric_floor": NaN,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 0.8953162431716919,
+     "mae": 0.6606267094612122,
+     "n_cells": 1971,
+     "crps": 0.45951522641719533,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.55
+    },
+    "DAE": {
+     "nrmse": 0.7163991928100586,
+     "mae": 0.48070475459098816,
+     "n_cells": 1971,
+     "crps": 0.47534083622878825,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "GAIN": {
+     "nrmse": 0.774206280708313,
+     "mae": 0.5521025061607361,
+     "n_cells": 1971,
+     "crps": 0.4594497298763794,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "MIWAE": {
+     "nrmse": 0.7664095163345337,
+     "mae": 0.45847541093826294,
+     "n_cells": 1971,
+     "crps": 0.3652234029496661,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "not-MIWAE": {
+     "nrmse": 0.8057916164398193,
+     "mae": 0.43560171127319336,
+     "n_cells": 1971,
+     "crps": 0.3558041526343922,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "Mean": {
+     "nrmse": 0.700186014175415,
+     "mae": 0.44200289249420166,
+     "n_cells": 1971,
+     "crps": 0.44200290917106566,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "Median": {
+     "nrmse": 0.7758756279945374,
+     "mae": 0.36369502544403076,
+     "n_cells": 1971,
+     "crps": 0.36369503473930104,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "kNN": {
+     "nrmse": 0.7001860737800598,
+     "mae": 0.44200295209884644,
+     "n_cells": 1971,
+     "crps": 0.44200293596537205,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.05
+    },
+    "MICE": {
+     "nrmse": 0.7239004373550415,
+     "mae": 0.47443559765815735,
+     "n_cells": 1971,
+     "crps": 0.3983115602557203,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 7.75
+    },
+    "MissForest": {
+     "nrmse": 0.7243648767471313,
+     "mae": 0.4531415104866028,
+     "n_cells": 1971,
+     "crps": 0.4531415235581947,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.1
+    },
+    "LOCF": {
+     "nrmse": 1.0294245481491089,
+     "mae": 0.46498334407806396,
+     "n_cells": 1971,
+     "crps": 0.4649833371888285,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.01
+    },
+    "Linear interpolation": {
+     "nrmse": 1.0294245481491089,
+     "mae": 0.46498334407806396,
+     "n_cells": 1971,
+     "crps": 0.4649833371888285,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    }
+   },
+   "conformal": {
+    "coverage": 0.958904109589041,
+    "width": 3.638094186782837,
+    "nominal": 0.9,
+    "groups": 17
+   },
+   "ledger_entry": "125ea62571eda7c39865367f6204a612917c8bf39f014bec64622047d9cc9a16"
+  },
+  "T1070.006": {
+   "imposed_cell_share": 0.011831275720164609,
+   "tampered_cells": 46,
+   "metric_complete": NaN,
+   "metric_floor": NaN,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 7.897562026977539,
+     "mae": 1.5708593130111694,
+     "n_cells": 46,
+     "crps": 1.4906869782567653,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.53
+    },
+    "DAE": {
+     "nrmse": 7.77397346496582,
+     "mae": 1.7822071313858032,
+     "n_cells": 46,
+     "crps": 1.7579522236877971,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "GAIN": {
+     "nrmse": 7.8946428298950195,
+     "mae": 1.658463716506958,
+     "n_cells": 46,
+     "crps": 1.5642420025333843,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "MIWAE": {
+     "nrmse": 7.950613498687744,
+     "mae": 1.7224079370498657,
+     "n_cells": 46,
+     "crps": 1.6088160062038706,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.01
+    },
+    "not-MIWAE": {
+     "nrmse": 7.984877109527588,
+     "mae": 1.6713405847549438,
+     "n_cells": 46,
+     "crps": 1.5562938209218176,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    },
+    "Mean": {
+     "nrmse": 7.877111434936523,
+     "mae": 1.5915988683700562,
+     "n_cells": 46,
+     "crps": 1.5915992230824803,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "Median": {
+     "nrmse": 7.900227069854736,
+     "mae": 1.5525532960891724,
+     "n_cells": 46,
+     "crps": 1.5525535124799479,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.0
+    },
+    "kNN": {
+     "nrmse": 7.883969306945801,
+     "mae": 1.4608598947525024,
+     "n_cells": 46,
+     "crps": 1.4608599472305048,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.06
+    },
+    "MICE": {
+     "nrmse": 7.5107855796813965,
+     "mae": 1.6214793920516968,
+     "n_cells": 46,
+     "crps": 1.523178844826964,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 5.94
+    },
+    "MissForest": {
+     "nrmse": 7.81371545791626,
+     "mae": 1.4854230880737305,
+     "n_cells": 46,
+     "crps": 1.485423150755789,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.08
+    },
+    "LOCF": {
+     "nrmse": 2.81392502784729,
+     "mae": 0.8550031781196594,
+     "n_cells": 46,
+     "crps": 0.8550031094447427,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.01
+    },
+    "Linear interpolation": {
+     "nrmse": 5.902942657470703,
+     "mae": 1.5292901992797852,
+     "n_cells": 46,
+     "crps": 1.5292901701253394,
+     "metric": NaN,
+     "recovery_ratio": NaN,
+     "sampling_seconds": 0.02
+    }
+   },
+   "conformal": {
+    "coverage": 0.9347826086956522,
+    "width": 4.026707649230957,
+    "nominal": 0.9,
+    "groups": 2
+   },
+   "ledger_entry": "9bc6b8a7a3be264d964162d9c4215ff154975207b0a4a7d880c1d54720cca182"
+  }
+ },
+ "replays": [
+  {
+   "incident": "malware/revil/inf1/data.yml",
+   "technique": "T1685",
+   "channel": "sysmon",
+   "status": "anchored (logging continued)",
+   "windows": 121,
+   "windows_destroyed": 81,
+   "scored_cells": 2187,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 0.9205209016799927,
+     "mae": 0.6103853583335876,
+     "n_cells": 2187,
+     "crps": 0.43056921806387993
+    },
+    "DAE": {
+     "nrmse": 0.6578971743583679,
+     "mae": 0.3679521977901459,
+     "n_cells": 2187,
+     "crps": 0.3625862643905538
+    },
+    "GAIN": {
+     "nrmse": 0.7019373178482056,
+     "mae": 0.4255594313144684,
+     "n_cells": 2187,
+     "crps": 0.3425257767735426
+    },
+    "MIWAE": {
+     "nrmse": 0.664154589176178,
+     "mae": 0.32258713245391846,
+     "n_cells": 2187,
+     "crps": 0.263581720615399
+    },
+    "not-MIWAE": {
+     "nrmse": 0.6902132034301758,
+     "mae": 0.317412406206131,
+     "n_cells": 2187,
+     "crps": 0.24807330152103113
+    },
+    "Mean": {
+     "nrmse": 0.6331261396408081,
+     "mae": 0.32411810755729675,
+     "n_cells": 2187,
+     "crps": 0.3241180902901419
+    },
+    "Median": {
+     "nrmse": 0.6544713973999023,
+     "mae": 0.2549598813056946,
+     "n_cells": 2187,
+     "crps": 0.25495986097075374
+    },
+    "kNN": {
+     "nrmse": 0.6331262588500977,
+     "mae": 0.32411810755729675,
+     "n_cells": 2187,
+     "crps": 0.3241181003179352
+    },
+    "MICE": {
+     "nrmse": 0.6561424136161804,
+     "mae": 0.3566763997077942,
+     "n_cells": 2187,
+     "crps": 0.29227258251918203
+    },
+    "MissForest": {
+     "nrmse": 0.6444558501243591,
+     "mae": 0.3298185467720032,
+     "n_cells": 2187,
+     "crps": 0.3298185413654776
+    },
+    "LOCF": {
+     "nrmse": 0.6675523519515991,
+     "mae": 0.24618327617645264,
+     "n_cells": 2187,
+     "crps": 0.24618329617412438
+    },
+    "Linear interpolation": {
+     "nrmse": 0.6675523519515991,
+     "mae": 0.24618327617645264,
+     "n_cells": 2187,
+     "crps": 0.24618329617412438
+    }
+   }
+  },
+  {
+   "incident": "apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml",
+   "technique": "T1685.005",
+   "channel": "security",
+   "status": "confirmed",
+   "windows": 451,
+   "windows_destroyed": 382,
+   "scored_cells": 8786,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 1.6012014150619507,
+     "mae": 0.9277726411819458,
+     "n_cells": 8786,
+     "crps": 0.7324805018288438
+    },
+    "DAE": {
+     "nrmse": 1.6075688600540161,
+     "mae": 0.8531173467636108,
+     "n_cells": 8786,
+     "crps": 0.8224094946944885
+    },
+    "GAIN": {
+     "nrmse": 1.6847772598266602,
+     "mae": 1.0736371278762817,
+     "n_cells": 8786,
+     "crps": 1.0251955898572322
+    },
+    "MIWAE": {
+     "nrmse": 1.6678460836410522,
+     "mae": 0.9371207356452942,
+     "n_cells": 8786,
+     "crps": 0.81363476240705
+    },
+    "not-MIWAE": {
+     "nrmse": 1.7035475969314575,
+     "mae": 0.9571277499198914,
+     "n_cells": 8786,
+     "crps": 0.8261738198223134
+    },
+    "Mean": {
+     "nrmse": 1.6513261795043945,
+     "mae": 0.7644253373146057,
+     "n_cells": 8786,
+     "crps": 0.7644253296452396
+    },
+    "Median": {
+     "nrmse": 1.6737691164016724,
+     "mae": 0.7715027332305908,
+     "n_cells": 8786,
+     "crps": 0.7715026763599173
+    },
+    "kNN": {
+     "nrmse": 1.5643445253372192,
+     "mae": 0.7289299964904785,
+     "n_cells": 8786,
+     "crps": 0.7289299694017752
+    },
+    "MICE": {
+     "nrmse": 1.7860039472579956,
+     "mae": 0.8836119174957275,
+     "n_cells": 8786,
+     "crps": 0.8340985067517661
+    },
+    "MissForest": {
+     "nrmse": 1.6581799983978271,
+     "mae": 0.7634235620498657,
+     "n_cells": 8786,
+     "crps": 0.7634235682572695
+    },
+    "LOCF": {
+     "nrmse": 1.5049493312835693,
+     "mae": 0.600421130657196,
+     "n_cells": 8786,
+     "crps": 0.6004210763508927
+    },
+    "Linear interpolation": {
+     "nrmse": 1.5049493312835693,
+     "mae": 0.600421130657196,
+     "n_cells": 8786,
+     "crps": 0.6004210763508927
+    }
+   }
+  },
+  {
+   "incident": "malware/clop/clop_b/clop_b.yml",
+   "technique": "T1685.005",
+   "channel": "sysmon",
+   "status": "unconfirmed (no clearing event)",
+   "windows": 93,
+   "windows_destroyed": 73,
+   "scored_cells": 1971,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 1.2716124057769775,
+     "mae": 0.6961696743965149,
+     "n_cells": 1971,
+     "crps": 0.528159454932389
+    },
+    "DAE": {
+     "nrmse": 1.2611949443817139,
+     "mae": 0.6436607241630554,
+     "n_cells": 1971,
+     "crps": 0.6383360073707548
+    },
+    "GAIN": {
+     "nrmse": 1.291633129119873,
+     "mae": 0.7082640528678894,
+     "n_cells": 1971,
+     "crps": 0.6189173758568459
+    },
+    "MIWAE": {
+     "nrmse": 1.2901736497879028,
+     "mae": 0.6183860898017883,
+     "n_cells": 1971,
+     "crps": 0.5179142930506953
+    },
+    "not-MIWAE": {
+     "nrmse": 1.2969392538070679,
+     "mae": 0.5963353514671326,
+     "n_cells": 1971,
+     "crps": 0.5145634362385428
+    },
+    "Mean": {
+     "nrmse": 1.2487494945526123,
+     "mae": 0.5990769267082214,
+     "n_cells": 1971,
+     "crps": 0.5990769429654942
+    },
+    "Median": {
+     "nrmse": 1.2964813709259033,
+     "mae": 0.5507447123527527,
+     "n_cells": 1971,
+     "crps": 0.5507446995079669
+    },
+    "kNN": {
+     "nrmse": 1.2487493753433228,
+     "mae": 0.5990769267082214,
+     "n_cells": 1971,
+     "crps": 0.5990769240026136
+    },
+    "MICE": {
+     "nrmse": 1.2662094831466675,
+     "mae": 0.630973219871521,
+     "n_cells": 1971,
+     "crps": 0.5446017254100491
+    },
+    "MissForest": {
+     "nrmse": 1.2310810089111328,
+     "mae": 0.5739706158638,
+     "n_cells": 1971,
+     "crps": 0.5739706751735969
+    },
+    "LOCF": {
+     "nrmse": 1.362858533859253,
+     "mae": 0.6502796411514282,
+     "n_cells": 1971,
+     "crps": 0.6502796178508808
+    },
+    "Linear interpolation": {
+     "nrmse": 1.362858533859253,
+     "mae": 0.6502796411514282,
+     "n_cells": 1971,
+     "crps": 0.6502796178508808
+    }
+   }
+  }
+ ],
+ "sampling_ms_per_record_all_K": 3.808,
+ "peak_rss_GB": 0.658,
+ "wall_seconds": 93.8
+}

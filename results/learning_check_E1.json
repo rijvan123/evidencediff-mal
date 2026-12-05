@@ -1,0 +1,103 @@
+{
+ "modality": "E1",
+ "batch": 512,
+ "train_rows": 13978,
+ "test_rows": 2000,
+ "baselines_nrmse": {
+  "mean": 0.9039081335067749,
+  "knn": 0.8872354030609131
+ },
+ "curve": [
+  {
+   "epoch": 5,
+   "seconds": 14.1,
+   "evidencediff_nrmse": 0.8356481790542603,
+   "evidencediff_crps": 0.28624533682940917,
+   "dae_nrmse": 0.844840943813324
+  },
+  {
+   "epoch": 10,
+   "seconds": 28.1,
+   "evidencediff_nrmse": 0.800584077835083,
+   "evidencediff_crps": 0.26638818879002396,
+   "dae_nrmse": 0.8572819828987122
+  },
+  {
+   "epoch": 15,
+   "seconds": 42.3,
+   "evidencediff_nrmse": 0.8033931851387024,
+   "evidencediff_crps": 0.26200771036290027,
+   "dae_nrmse": 0.8156026601791382
+  },
+  {
+   "epoch": 20,
+   "seconds": 56.5,
+   "evidencediff_nrmse": 0.7846888303756714,
+   "evidencediff_crps": 0.25066200494570007,
+   "dae_nrmse": 0.8231110572814941
+  },
+  {
+   "epoch": 25,
+   "seconds": 70.0,
+   "evidencediff_nrmse": 0.7578993439674377,
+   "evidencediff_crps": 0.21943562807828343,
+   "dae_nrmse": 0.8522095084190369
+  },
+  {
+   "epoch": 30,
+   "seconds": 84.0,
+   "evidencediff_nrmse": 0.7606551647186279,
+   "evidencediff_crps": 0.2326333005835621,
+   "dae_nrmse": 0.850342333316803
+  },
+  {
+   "epoch": 35,
+   "seconds": 97.9,
+   "evidencediff_nrmse": 0.7697660326957703,
+   "evidencediff_crps": 0.23075827042993677,
+   "dae_nrmse": 0.8331815004348755
+  },
+  {
+   "epoch": 40,
+   "seconds": 112.0,
+   "evidencediff_nrmse": 0.7692831754684448,
+   "evidencediff_crps": 0.2278034710446489,
+   "dae_nrmse": 0.8562262654304504
+  },
+  {
+   "epoch": 45,
+   "seconds": 126.8,
+   "evidencediff_nrmse": 0.7604548335075378,
+   "evidencediff_crps": 0.2205428589928609,
+   "dae_nrmse": 0.8183583617210388
+  },
+  {
+   "epoch": 50,
+   "seconds": 141.1,
+   "evidencediff_nrmse": 0.7828596830368042,
+   "evidencediff_crps": 0.2512372487146763,
+   "dae_nrmse": 0.8356031775474548
+  },
+  {
+   "epoch": 55,
+   "seconds": 155.2,
+   "evidencediff_nrmse": 0.7790733575820923,
+   "evidencediff_crps": 0.23625811128695323,
+   "dae_nrmse": 0.8585501909255981
+  },
+  {
+   "epoch": 60,
+   "seconds": 169.3,
+   "evidencediff_nrmse": 0.7703289985656738,
+   "evidencediff_crps": 0.2340775252026454,
+   "dae_nrmse": 0.8396084308624268
+  },
+  {
+   "epoch": 65,
+   "seconds": 184.1,
+   "evidencediff_nrmse": 0.7782332301139832,
+   "evidencediff_crps": 0.23986701547539704,
+   "dae_nrmse": 0.8474434614181519
+  }
+ ]
+}

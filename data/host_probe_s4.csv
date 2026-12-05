@@ -1,0 +1,28 @@
+host,url,purpose,connect_code,http_code,time_s,curl_exit,verdict,probed_utc
+github.com,https://github.com/splunk/attack_data,GitHub web pages,200,403,0.099224,0,blocked or forbidden (origin 403),2026-11-28T16:25:35Z
+api.github.com,https://api.github.com/repos/splunk/attack_data,GitHub REST API,200,403,0.243548,0,blocked or forbidden (origin 403),2026-11-28T16:25:36Z
+codeload.github.com,https://codeload.github.com/mpasco/MemMal-D2024/tar.gz/refs/heads/main,GitHub archive downloads,200,403,0.280985,0,blocked or forbidden (origin 403),2026-11-28T16:25:36Z
+objects.githubusercontent.com,https://objects.githubusercontent.com/,GitHub release assets,200,404,0.281754,0,reachable,2026-11-28T16:25:36Z
+raw.githubusercontent.com,https://raw.githubusercontent.com/splunk/attack_data/master/README.md,single raw files (D2 CSVs; ATT&CK STIX),200,200,0.416488,0,reachable,2026-11-28T16:25:37Z
+media.githubusercontent.com,https://media.githubusercontent.com/media/splunk/attack_data/master/README.md,Git LFS media (D1 logs),200,404,0.254134,0,reachable,2026-11-28T16:25:37Z
+pypi.org,https://pypi.org/simple/lightgbm/,Python package index,000,200,0.236366,0,reachable,2026-11-28T16:25:37Z
+files.pythonhosted.org,https://files.pythonhosted.org/packages/,Python package files,000,404,0.392253,0,reachable,2026-11-28T16:25:38Z
+download.pytorch.org,https://download.pytorch.org/whl/cpu/torch/,PyTorch CPU wheels,200,200,0.197236,0,reachable,2026-11-28T16:25:38Z
+registry.npmjs.org,https://registry.npmjs.org/docx,Node packages (docx),000,200,0.057150,0,reachable,2026-11-28T16:25:38Z
+huggingface.co,https://huggingface.co/api/datasets?search=EMBER2024,EMBER2024 (O1),200,200,0.115332,0,reachable,2026-11-28T16:25:38Z
+zenodo.org,https://zenodo.org/api/records?q=EMBER2024&size=1,datasets and software archive,200,200,1.454414,0,reachable,2026-11-28T16:25:39Z
+doi.org,https://doi.org/10.1016/j.cose.2024.103864,DOI resolution,200,302,0.124624,0,reachable,2026-11-28T16:25:40Z
+api.crossref.org,https://api.crossref.org/works/10.1016/j.cose.2024.103864,reference metadata (S8),200,200,0.369907,0,reachable,2026-11-28T16:25:40Z
+api.openalex.org,https://api.openalex.org/works/doi:10.1016/j.cose.2024.103864,reference metadata (S8),200,200,0.228092,0,reachable,2026-11-28T16:25:40Z
+attack.mitre.org,https://attack.mitre.org/resources/versions/,ATT&CK web pages,200,200,0.178605,0,reachable,2026-11-28T16:25:40Z
+data.mendeley.com,https://data.mendeley.com/,dataset host,200,200,0.553658,0,reachable,2026-11-28T16:25:41Z
+ieee-dataport.org,https://ieee-dataport.org/,dataset host,200,200,0.192579,0,reachable,2026-11-28T16:25:41Z
+www.nature.com,https://www.nature.com/srep/publish/guidelines,journal guidelines,200,301,0.294452,0,reachable,2026-11-28T16:25:42Z
+arxiv.org,https://arxiv.org/abs/2405.20690,preprints (bounded exceptions B),200,200,0.141430,0,reachable,2026-11-28T16:25:42Z
+export.arxiv.org,https://export.arxiv.org/api/query?id_list=2405.20690,preprint metadata API,200,200,0.252518,0,reachable,2026-11-28T16:25:42Z
+www.sciencedirect.com,https://www.sciencedirect.com/,publisher pages,200,403,0.246942,0,blocked or forbidden (origin 403),2026-11-28T16:25:42Z
+ieeexplore.ieee.org,https://ieeexplore.ieee.org/,publisher pages,200,418,0.151071,0,reachable,2026-11-28T16:25:42Z
+dl.acm.org,https://dl.acm.org/,publisher pages,200,403,0.162266,0,blocked or forbidden (origin 403),2026-11-28T16:25:43Z
+link.springer.com,https://link.springer.com/,publisher pages,200,303,0.278578,0,reachable,2026-11-28T16:25:43Z
+www.scimagojr.com,https://www.scimagojr.com/,journal quartiles,200,403,0.143966,0,blocked or forbidden (origin 403),2026-11-28T16:25:43Z
+mjl.clarivate.com,https://mjl.clarivate.com/,journal indexing,200,200,0.502527,0,reachable,2026-11-28T16:25:43Z

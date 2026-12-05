@@ -1,0 +1,60 @@
+{
+ "configuration (svcscan, callbacks, modules)": {
+  "features": 11,
+  "roc_auc": 0.9999538045807923,
+  "pr_auc": 0.9999220255377641,
+  "tpr_at_fpr_1pct": 1.0
+ },
+ "process and handle counts (pslist, handles)": {
+  "features": 18,
+  "roc_auc": 0.9999881937359898,
+  "pr_auc": 0.9999875624196296,
+  "tpr_at_fpr_1pct": 0.99990091652217
+ },
+ "injection and hiding indicators (malfind, ldrmodules, psxview)": {
+  "features": 24,
+  "roc_auc": 0.9999759477312489,
+  "pr_auc": 0.9999750816664008,
+  "tpr_at_fpr_1pct": 0.99990091652217
+ },
+ "all 55 features": {
+  "features": 55,
+  "roc_auc": 0.9999993922282582,
+  "pr_auc": 0.9999993735559674,
+  "tpr_at_fpr_1pct": 1.0
+ },
+ "best single features (test ROC-AUC, either direction)": [
+  [
+   "dlllist.avg_dlls_per_proc",
+   0.9968
+  ],
+  [
+   "svcscan.nservices",
+   0.9965
+  ],
+  [
+   "svcscan.shared_process_services",
+   0.9948
+  ],
+  [
+   "svcscan.kernel_drivers",
+   0.9945
+  ],
+  [
+   "handles.avg_handles_per_proc",
+   0.9921
+  ],
+  [
+   "pslist.avg_handlers",
+   0.9913
+  ],
+  [
+   "handles.nevent",
+   0.9891
+  ],
+  [
+   "handles.nthread",
+   0.9889
+  ]
+ ]
+}

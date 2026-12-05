@@ -1,0 +1,77 @@
+item,value,source,key,kind
+Fig7 E3 complete accuracy,0.31,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,methods/EvidenceDiff-Mal/down_full,measured
+Fig7 E3 degraded accuracy MCAR50,0.03,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,methods/Floor (zero fill)/down,measured
+Fig7 E3 P accuracy MCAR50,0.29,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,methods/EvidenceDiff-Mal/down,measured
+Fig7 E3 kNN accuracy MCAR50,0.18,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,methods/kNN/down,measured
+Fig7 E3 DAE accuracy MCAR50,0.31,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,methods/DAE/down,measured
+Fig7 E3 native accuracy MCAR50,0.16,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,methods/Native-NaN indicator LR/down,measured
+Fig7 E3 P recovery MCAR50,0.91,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,methods/EvidenceDiff-Mal/recovery,measured
+Fig7 E3 P recovery MCAR50 CI,0.78,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,methods/EvidenceDiff-Mal/recovery_ci[0],measured
+Fig7 E3 P recovery MCAR50 CI,1.04,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,methods/EvidenceDiff-Mal/recovery_ci[1],measured
+Fig7 E3 P recovery T1027.002 50,0.32,aggregate/tests_E3.json:settings/13_T1027.002-missing@0.5,methods/EvidenceDiff-Mal/recovery,measured
+Fig7 E3 P recovery T1027.002 CI,0.18,aggregate/tests_E3.json:settings/13_T1027.002-missing@0.5,methods/EvidenceDiff-Mal/recovery_ci[0],measured
+Fig7 E3 P recovery T1027.002 CI,0.47,aggregate/tests_E3.json:settings/13_T1027.002-missing@0.5,methods/EvidenceDiff-Mal/recovery_ci[1],measured
+Fig7 E3 DAE recovery T1027.002 50,0.54,aggregate/tests_E3.json:settings/13_T1027.002-missing@0.5,methods/DAE/recovery,measured
+Fig7 E1 complete tactic AUC,0.57,aggregate/tests_E1.json:settings/02_mcar_cell@0.5,methods/EvidenceDiff-Mal/down_full,measured
+"Fig7d technique masks with lower CRPS (CI<0), per modality",E1 0/7; E2 6/6; E3 3/6,aggregate/tests_E*.json,settings/T*@0.5/comparison/crps/diff_ci,measured
+"Fig7d technique masks with lower NRMSE (CI<0), per modality",E1 0/7; E2 0/6; E3 0/6,aggregate/tests_E*.json,settings/T*@0.5/comparison/nrmse/diff_ci,measured
+Fig8 AUT E1,1.01,aggregate/tests_E1.json,temporal/aut_P,measured
+Fig8 AUT E2,0.50,aggregate/tests_E2.json,temporal/aut_P,measured
+Fig8 AUT E3,0.77,aggregate/tests_E3.json,temporal/aut_P,measured
+Fig8 D3 P NRMSE MCAR50,7.4,E1/main/seed*/results/d3.json,settings/mcar_cell@0.5/EvidenceDiff-Mal/nrmse,measured
+Fig8 D3 best NRMSE MCAR50,5.2,E1/main/seed*/results/d3.json,settings/mcar_cell@0.5/Linear interpolation/nrmse,measured
+Fig8 D3 complete AUC,0.47,E1/main/seed*/results/d3.json,complete_macro_roc_auc,measured
+Fig8 test coverage min,0.788,aggregate/tests_E*.json,settings/*@0.5/conformal/0.1/test_coverage,measured
+Fig8 test coverage max,0.927,aggregate/tests_E*.json,settings/*@0.5/conformal/0.1/test_coverage,measured
+Fig8 within coverage min,0.844,aggregate/tests_E*.json,settings/*@0.5/conformal/0.1/within_coverage,measured
+Fig8 within coverage max,0.928,aggregate/tests_E*.json,settings/*@0.5/conformal/0.1/within_coverage,measured
+Fig8 lowest test coverage,0.788,aggregate/tests_E1.json,T1070.006@0.5/conformal/0.1/test_coverage,measured
+Fig8 risk at 0.5 E1 mcar_cell,0.71,aggregate/tests_E1.json:settings/02_mcar_cell@0.5,abstention/risk_coverage[~0.5],measured
+Fig8 risk at 1.0 E1 mcar_cell,0.83,aggregate/tests_E1.json:settings/02_mcar_cell@0.5,abstention/risk_coverage[1.0],measured
+Fig8 risk at 0.5 E1 mnar_cell,1.05,aggregate/tests_E1.json:settings/09_mnar_cell@0.5,abstention/risk_coverage[~0.5],measured
+Fig8 risk at 1.0 E1 mnar_cell,1.20,aggregate/tests_E1.json:settings/09_mnar_cell@0.5,abstention/risk_coverage[1.0],measured
+Fig8 risk at 0.5 E2 mcar_cell,0.22,aggregate/tests_E2.json:settings/02_mcar_cell@0.5,abstention/risk_coverage[~0.5],measured
+Fig8 risk at 1.0 E2 mcar_cell,0.38,aggregate/tests_E2.json:settings/02_mcar_cell@0.5,abstention/risk_coverage[1.0],measured
+Fig8 risk at 0.5 E2 mnar_cell,0.27,aggregate/tests_E2.json:settings/09_mnar_cell@0.5,abstention/risk_coverage[~0.5],measured
+Fig8 risk at 1.0 E2 mnar_cell,0.64,aggregate/tests_E2.json:settings/09_mnar_cell@0.5,abstention/risk_coverage[1.0],measured
+Fig8 risk at 0.5 E3 mcar_cell,0.74,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,abstention/risk_coverage[~0.5],measured
+Fig8 risk at 1.0 E3 mcar_cell,0.77,aggregate/tests_E3.json:settings/02_mcar_cell@0.5,abstention/risk_coverage[1.0],measured
+Fig8 risk at 0.5 E3 mnar_cell,0.73,aggregate/tests_E3.json:settings/09_mnar_cell@0.5,abstention/risk_coverage[~0.5],measured
+Fig8 risk at 1.0 E3 mnar_cell,0.76,aggregate/tests_E3.json:settings/09_mnar_cell@0.5,abstention/risk_coverage[1.0],measured
+Fig9 gap E1 log loss min,0.96,aggregate/extras.json,gap/E1|seed*/per_technique,measured
+Fig9 gap E1 log loss max,0.98,aggregate/extras.json,gap/E1|seed*/per_technique,measured
+Fig9 gap E1 artefacts min,0.50,aggregate/extras.json,gap/E1|seed*/per_technique,measured
+Fig9 gap E1 artefacts max,0.71,aggregate/extras.json,gap/E1|seed*/per_technique,measured
+Fig9 gap E2 min,0.95,aggregate/extras.json,gap/E2|seed*/per_technique,measured
+Fig9 gap E2 max,0.99,aggregate/extras.json,gap/E2|seed*/per_technique,measured
+Fig9 gap E3 min,0.98,aggregate/extras.json,gap/E3|seed*/per_technique,measured
+Fig9 gap E3 max,1.00,aggregate/extras.json,gap/E3|seed*/per_technique,measured
+Fig9 replay gap AUC min,0.92,aggregate/extras.json,gap/E1|seed*/replays/*/roc_auc,measured
+Fig9b deviation degraded,0.034,aggregate/fig9b_summary.json,mean_deviation_degraded,measured
+Fig9b deviation reconstructed,0.065,aggregate/fig9b_summary.json,mean_deviation_reconstructed,measured
+Fig9c cell coverage,0.71,aggregate/fig9c_summary.json,cell_conformal_coverage_alpha0.1,measured
+Fig9c window conformal coverage,0.41,aggregate/fig9c_summary.json,window_sum_conformal_coverage,measured
+Fig9c window raw coverage,0.18,aggregate/fig9c_summary.json,window_sum_raw_5_95_coverage,measured
+Fig9d accepted share E1,0.00,aggregate/tests_E1.json:settings/13_T1685.005@0.5,abstention/accepted_test,measured
+Fig9d accepted share E2,1.00,aggregate/tests_E2.json:settings/13_T1014-missing@0.5,abstention/accepted_test,measured
+Fig9d accepted share E3,0.52,aggregate/tests_E3.json:settings/13_T1027.002-missing@0.5,abstention/accepted_test,measured
+Fig9d FIR accepted E3,0.025,aggregate/tests_E3.json:settings/13_T1027.002-missing@0.5,abstention/unit_fir_accepted,measured
+Fig10 ledger append ms/1000,48,aggregate/extras.json,ledger/*/append_ms_per_1000,measured
+Fig10 ledger bytes/entry,527,aggregate/extras.json,ledger/*/bytes_per_entry,measured
+Fig10 ledger tamper detection min,1.00,aggregate/extras.json,ledger/*/tamper_detection_rate,measured
+Fig10 MIA EvidenceDiff-Mal min,0.47,aggregate/extras.json,mia/*/methods/EvidenceDiff-Mal/mia_auc,measured
+Fig10 MIA EvidenceDiff-Mal max,0.56,aggregate/extras.json,mia/*/methods/EvidenceDiff-Mal/mia_auc,measured
+Fig10 MIA kNN min,0.50,aggregate/extras.json,mia/*/methods/kNN/mia_auc,measured
+Fig10 MIA kNN max,0.62,aggregate/extras.json,mia/*/methods/kNN/mia_auc,measured
+Fig10 dependence E1 T1685.005,0.33,aggregate/extras.json,depend/E1|seed0/per_technique/T1685.005/dependence_mean,measured
+Fig10 dependence E3 T1027.002,0.71,aggregate/extras.json,depend/E3|seed0/per_technique/T1027.002/missing/dependence_mean,measured
+Fig10 cost E1|seed0 S50 K10,5,aggregate/extras.json,"cost/E1|seed0/grid/S=50,K=10/ms_per_record",measured
+Fig10 cost E2|seed0 S50 K10,1,aggregate/extras.json,"cost/E2|seed0/grid/S=50,K=10/ms_per_record",measured
+Fig10 cost E3|seed0 S50 K10,26,aggregate/extras.json,"cost/E3|seed0/grid/S=50,K=10/ms_per_record",measured
+T3 E1 NRMSE rel,-6.7,aggregate/tests_E1.json,overall50/all/comparison_nrmse/relative_pct,measured
+T3 E1 CRPS rel,-3.7,aggregate/tests_E1.json,overall50/all/comparison_crps/relative_pct,measured
+T3 E2 NRMSE rel,+7.7,aggregate/tests_E2.json,overall50/all/comparison_nrmse/relative_pct,measured
+T3 E2 CRPS rel,-1.5,aggregate/tests_E2.json,overall50/all/comparison_crps/relative_pct,measured
+T3 E3 NRMSE rel,+10.5,aggregate/tests_E3.json,overall50/all/comparison_nrmse/relative_pct,measured
+T3 E3 CRPS rel,+5.0,aggregate/tests_E3.json,overall50/all/comparison_crps/relative_pct,measured
+T3 E3 accuracy diff,-0.008,aggregate/tests_E3.json,overall50/technique/comparison_down/diff,measured

@@ -1,0 +1,44 @@
+{
+ "title": "Table 2. Datasets, provenance, splits and mask protocols.",
+ "rows": [
+  {
+   "Dataset (evidence)": "D1 Splunk attack_data (E1 host telemetry)",
+   "Source, commit, licence": "github.com/splunk/attack_data, commit dee658ae (25 Nov 2026), Apache-2.0",
+   "Records used": "1,014 Windows log files (8.47 GB) of 838 incidents with Windows logs; 391 incidents kept (≥ 10 events, ≥ 3 windows); 23,571 30-s windows × 89 features (66 event-ID counts, 4 other-event counts, 19 field statistics)",
+   "Split": "Temporal by descriptor date: train 2020–2024 (333 incidents, 13,978 windows), test 2025–2026 (55 incidents, 8,928 windows); group-aware by incident. S5 subsets: model fitting 233 training incidents (7,355 windows), calibration 50 (1,049), within-period check 50 (1,081); test 55 incidents, at most 40 windows each (899 windows; 44 with tactic labels).",
+   "Labels": "ATT&CK v20.1 techniques (142 in training) and tactics (10 with ≥ 10 training incidents); malware family (33); one label set per incident",
+   "Masks": "MCAR, MAR, MNAR (cell, event-type group, window) at 10–90%; T1685.005, T1685.001, T1685, T1690; T1070.004, T1070.006, T1564.004 (simulated); all incidents alike",
+   "Replays": "3 incidents, evaluation only: 1 confirmed clearing, 1 unconfirmed clearing, 1 anchored switch-off; 66,886 events destroyed"
+  },
+  {
+   "Dataset (evidence)": "D3 OTRF Security-Datasets (E1, external)",
+   "Source, commit, licence": "github.com/OTRF/Security-Datasets, commit d9d40ef1 (20 Sep 2023), MIT",
+   "Records used": "110 host archives with metadata; 81 kept, 406 windows, 729,205 events; D1 training vocabulary",
+   "Split": "Test only (cross-source D1 → D3); never used for training. S5: all 81 kept archives (406 windows), masked as D1.",
+   "Labels": "ATT&CK v20.1 techniques (39) from dataset metadata",
+   "Masks": "As D1",
+   "Replays": "4 archives, anchored switch-offs (9 channel plans, 10,279 events)"
+  },
+  {
+   "Dataset (evidence)": "D2 MemMal-D2024 (E2 volatile memory)",
+   "Source, commit, licence": "github.com/mpasco/MemMal-D2024, commit c0504581 (27 Apr 2024), Apache-2.0",
+   "Records used": "58,168 records; 568 exact duplicates removed → 57,600; 55 Volatility features in 9 plugin groups",
+   "Split": "Temporal on malware year: train ≤ 2018 (8,184 malicious, 8,445 benign), test 2019–2021 (20,185, 20,786); benign records split at random in the same proportion; group-aware by sample hash; test streams at 1, 5 and 10% malicious. S5 subsets: model fitting 11,634 training records (5,721 malicious, 5,913 benign); calibration 1,002 and within-period check 1,000, stratified by year and class; test 2,002 (987 malicious, 1,015 benign), stratified.",
+   "Labels": "Benign or malicious; category (3); family (15)",
+   "Masks": "MCAR, MAR, MNAR (cell, plugin group) at 10–90%; T1014, T1055, T1055.012 on 10–90% of records (benign and malicious alike), tamper towards benign donors or drop",
+   "Replays": "None (no real memory anti-forensics in the data)"
+  },
+  {
+   "Dataset (evidence)": "D4 MOTIF (E3 static PE file)",
+   "Source, commit, licence": "github.com/boozallen/MOTIF, commit 68525d48 (27 Oct 2022), Booz Allen Public License v1.0",
+   "Records used": "3,095 files, 2,381 EMBER v2 features in 9 groups (binaries never downloaded)",
+   "Split": "Temporal on report date: train ≤ 2020-05-14 (2,477), later test (618); 427 test files from families unseen in training (open set). S5 subsets: model fitting 1,733 training files; calibration 200 and within-period check 200; test 297 files = all 167 closed-set test files (17 families) + 130 open-set files drawn at random; closed set = 107 families with ≥ 5 model-fitting files.",
+   "Labels": "Family (454); closed set: 135 families with ≥ 5 training files (170 test files)",
+   "Masks": "MCAR, MAR, MNAR (cell, group) at 10–90%; T1027.002, T1027 (strings, header) on 10–90% of files, tamper with packer-like donors or drop",
+   "Replays": "None"
+  }
+ ],
+ "notes": "ATT&CK, MITRE Adversarial Tactics, Techniques and Common Knowledge (Enterprise v20.1); MCAR, MAR, MNAR, missing completely at random, at random and not at random; PE, portable executable; EMBER v2, EMBER feature version 2. Techniques: T1685.005 Clear Windows Event Logs; T1685.001 Disable or Modify Windows Event Log; T1685 Disable or Modify Tools; T1690 Prevent Command History Logging; T1070.004 File Deletion; T1070.006 Timestomp; T1564.004 NTFS File Attributes; T1014 Rootkit; T1055 Process Injection; T1055.012 Process Hollowing; T1027.002 Software Packing; T1027 Obfuscated Files or Information. Replay status: confirmed, a clearing event follows the clearing command; unconfirmed, the command is logged but no clearing event; anchored, logging continued after a switch-off command, so the loss is counterfactual at a real time point. Masks act only on evidence that was acquired; channels never acquired for an incident stay unknown and are never scored. All values were measured from the downloaded files (Data Provenance Log, Supplementary Table S4). S5 subsets: the training period was divided at random into model-fitting (70%), calibration (15%) and within-period (15%) parts, by incident (D1), by sample hash (D2) and by file (D4); every reconstructor and downstream model was fitted on the model-fitting part only. Test subsets were drawn once (fixed seed) to keep the full grid within the 2-vCPU budget, and the same rows were used for every method and seed.",
+ "description": "Table 2 lists the four evidence sources, how each was split in time and how its evidence was degraded. Read each row from left to right: source and commit, what was kept, the training and test periods with the subsets used in the experiments, the labels and the mask families. Every method saw the same fixed rows: 55 D1 test incidents, 2,002 D2 test records and 297 D4 test files. Real anti-forensic ground truth is scarce (three D1 incidents and four D3 archives with forwarded evidence on the destroyed side), so the ATT&CK-grounded masks, applied to every record alike, carry objective O1 and the replays serve as a real-incident check.",
+ "description_words": 110
+}

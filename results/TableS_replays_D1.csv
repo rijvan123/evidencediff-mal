@@ -1,0 +1,175 @@
+seed,incident,technique,status,scored_cells,method,nrmse,mae,crps
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,EvidenceDiff-Mal,0.7122961282730103,0.3551519513130188,0.27313702973798104
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,DAE,0.6520850658416748,0.3844091594219208,0.3782807026708284
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,GAIN,0.908006489276886,0.642776370048523,0.49759692709295317
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MIWAE,0.8153947591781616,0.37479647994041443,0.48287316961166143
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,not-MIWAE,0.8899087309837341,0.3983413577079773,0.31543629476719914
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Mean,0.6840999722480774,0.4262353181838989,0.4262353098688534
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Median,0.6408129334449768,0.2140839844942093,0.21408398436815923
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,kNN,0.6847299337387085,0.42861297726631165,0.42861297059715625
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MICE,0.7473628520965576,0.49553245306015015,0.38188376266568475
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MissForest,0.7632132172584534,0.48543301224708557,0.485432983551108
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,LOCF,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed0,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Linear interpolation,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,EvidenceDiff-Mal,1.4368674755096436,0.7462300658226013,0.6264506453888423
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,DAE,1.3275339603424072,0.721297025680542,0.6811634631662584
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,GAIN,1.5490362644195557,0.9445257782936096,0.8601934564179664
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MIWAE,10.51734447479248,5.695332050323486,5.392796859966589
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,not-MIWAE,2.258916139602661,0.9220518469810486,0.8934279607313752
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Mean,1.6326559782028198,0.7702498435974121,0.7702498397134387
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Median,1.6737691164016724,0.7715027332305908,0.7715026763599173
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,kNN,1.4001760482788086,0.7570474743843079,0.7570474780409097
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MICE,1.381013035774231,0.7471674680709839,0.6768763256056918
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MissForest,1.5252995491027832,0.8162897825241089,0.8162897371371325
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,LOCF,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed0,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Linear interpolation,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,EvidenceDiff-Mal,1.2807272672653198,0.6003389358520508,0.47876878253801947
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,DAE,1.2477335929870605,0.6503743529319763,0.6442744288747534
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,GAIN,1.4026505947113037,0.8909194469451904,0.7196150544643318
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MIWAE,1.3950468301773071,0.6915279030799866,0.7203692167467944
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,not-MIWAE,1.4382572174072266,0.7417087554931641,0.6295423627447055
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Mean,1.2604560852050781,0.6863848567008972,0.6863848083930866
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Median,1.319301962852478,0.5647008419036865,0.5647009172562353
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,kNN,1.2597805261611938,0.6878283619880676,0.6878283746216403
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MICE,1.312445044517517,0.7606419920921326,0.6154965270222781
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MissForest,1.2670313119888306,0.7045053839683533,0.7045053543125098
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,LOCF,1.362858533859253,0.6502796411514282,0.6502796178508808
+seed0,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Linear interpolation,1.362858533859253,0.6502796411514282,0.6502796178508808
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,EvidenceDiff-Mal,0.665198028087616,0.30763956904411316,0.24296118237006928
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,DAE,0.6392198204994202,0.3566831052303314,0.3503444203795663
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,GAIN,0.902725100517273,0.6588619947433472,0.4932455657108189
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MIWAE,0.8205958008766174,0.40263503789901733,0.48018405240308426
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,not-MIWAE,0.8750142455101013,0.42261168360710144,0.33411909887594865
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Mean,0.6840999722480774,0.4262353181838989,0.4262353098688534
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Median,0.6408129334449768,0.2140839844942093,0.21408398436815923
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,kNN,0.6850547194480896,0.42478108406066895,0.42478106326751913
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MICE,0.7857831716537476,0.5200862884521484,0.4198329952204372
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MissForest,0.7217273116111755,0.4441143870353699,0.44411436882965305
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,LOCF,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed1,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Linear interpolation,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,EvidenceDiff-Mal,1.3981794118881226,0.7510024309158325,0.6190506041123814
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,DAE,1.2561602592468262,0.7102243900299072,0.6642727695478877
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,GAIN,5.127318859100342,3.887446165084839,3.6956252577604873
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MIWAE,3.6410815715789795,1.1974916458129883,1.141531063361185
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,not-MIWAE,2.658505439758301,1.045026183128357,0.997734955532264
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Mean,1.6326559782028198,0.7702498435974121,0.7702498397134387
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Median,1.6737691164016724,0.7715027332305908,0.7715026763599173
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,kNN,1.4125676155090332,0.7114019989967346,0.711401984182918
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MICE,1.3709561824798584,0.7608924508094788,0.6907182806246495
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MissForest,1.5031341314315796,0.7082161903381348,0.7082161791512398
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,LOCF,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed1,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Linear interpolation,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,EvidenceDiff-Mal,1.3032103776931763,0.6099616289138794,0.48995192752161526
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,DAE,1.2469812631607056,0.628160834312439,0.6219798943713766
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,GAIN,1.357297658920288,0.8813121318817139,0.6909342335314953
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MIWAE,1.3859165906906128,0.6842643618583679,0.6692057272783123
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,not-MIWAE,1.8470187187194824,0.8336549997329712,0.6790208678488597
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Mean,1.2604560852050781,0.6863848567008972,0.6863848083930866
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Median,1.319301962852478,0.5647008419036865,0.5647009172562353
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,kNN,1.2636255025863647,0.6874392032623291,0.6874391734132279
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MICE,1.3259714841842651,0.7827041149139404,0.6345037893246677
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MissForest,1.2698438167572021,0.687552809715271,0.6875528166744383
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,LOCF,1.362858533859253,0.6502796411514282,0.6502796178508808
+seed1,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Linear interpolation,1.362858533859253,0.6502796411514282,0.6502796178508808
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,EvidenceDiff-Mal,0.6867467164993286,0.33365947008132935,0.2556332084308922
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,DAE,0.6514588594436646,0.3900600075721741,0.38325216119662703
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,GAIN,0.9638471007347107,0.6894620656967163,0.5350704719187721
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MIWAE,0.6986746191978455,0.3187103867530823,0.3460039061510383
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,not-MIWAE,0.7311252951622009,0.3224238157272339,0.2575029220779651
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Mean,0.6840999722480774,0.4262353181838989,0.4262353098688534
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Median,0.6408129334449768,0.2140839844942093,0.21408398436815923
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,kNN,0.6812171339988708,0.42306452989578247,0.42306452190778576
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MICE,0.7507836222648621,0.5026184320449829,0.3897802282752376
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MissForest,0.6688112020492554,0.36822083592414856,0.36822080850400196
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,LOCF,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed2,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Linear interpolation,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,EvidenceDiff-Mal,1.4153027534484863,0.7356172204017639,0.6121360701874349
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,DAE,1.3432416915893555,0.7411726117134094,0.6903301607072886
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,GAIN,1.435370922088623,0.8977599143981934,0.8036000864911848
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MIWAE,4.244882106781006,1.3482621908187866,1.2845768598897245
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,not-MIWAE,2.7294821739196777,1.056825041770935,1.0120700473991409
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Mean,1.6326559782028198,0.7702498435974121,0.7702498397134387
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Median,1.6737691164016724,0.7715027332305908,0.7715026763599173
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,kNN,1.416886568069458,0.7277351021766663,0.7277351006824797
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MICE,1.425047755241394,0.7817075252532959,0.7170142719389112
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MissForest,1.565780758857727,0.7308279275894165,0.7308279063375385
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,LOCF,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed2,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Linear interpolation,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,EvidenceDiff-Mal,1.2863034009933472,0.5956683158874512,0.4828930022292136
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,DAE,1.23545241355896,0.6446574926376343,0.6378458542663128
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,GAIN,1.4196687936782837,0.9121192693710327,0.7396339266031859
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MIWAE,1.3497835397720337,0.6579976677894592,0.5990921596187858
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,not-MIWAE,1.7927861213684082,0.7290189266204834,0.5952718990751471
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Mean,1.2604560852050781,0.6863848567008972,0.6863848083930866
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Median,1.319301962852478,0.5647008419036865,0.5647009172562353
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,kNN,1.2577205896377563,0.6823487877845764,0.6823487705737731
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MICE,1.299485206604004,0.7448705434799194,0.5987381574640642
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MissForest,1.278092861175537,0.6498321890830994,0.6498321810277025
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,LOCF,1.362858533859253,0.6502796411514282,0.6502796178508808
+seed2,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Linear interpolation,1.362858533859253,0.6502796411514282,0.6502796178508808
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,EvidenceDiff-Mal,0.6570271849632263,0.30190762877464294,0.23205322141474075
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,DAE,0.6466909646987915,0.37164777517318726,0.3657652308572213
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,GAIN,0.8965024352073669,0.6363518238067627,0.48510149067434205
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MIWAE,0.6601171493530273,0.28377753496170044,0.2463267439444398
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,not-MIWAE,0.7530936002731323,0.3382556140422821,0.2600968483267862
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Mean,0.6840999722480774,0.4262353181838989,0.4262353098688534
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Median,0.6408129334449768,0.2140839844942093,0.21408398436815923
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,kNN,0.686490535736084,0.43093422055244446,0.4309342331191245
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MissForest,0.6716005206108093,0.37938183546066284,0.3793818390335007
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,LOCF,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed3,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Linear interpolation,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,EvidenceDiff-Mal,1.403556227684021,0.7498786449432373,0.6292416604643232
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,DAE,1.3755358457565308,0.744612991809845,0.7052844705513084
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,GAIN,1.7641103267669678,1.284252643585205,1.1900695290166754
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MIWAE,2.8917815685272217,1.070351004600525,1.0230232878325731
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,not-MIWAE,2.936068058013916,1.1320711374282837,1.093833789937848
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Mean,1.6326559782028198,0.7702498435974121,0.7702498397134387
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Median,1.6737691164016724,0.7715027332305908,0.7715026763599173
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,kNN,1.3771828413009644,0.7061121463775635,0.7061121435808397
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MissForest,1.466339349746704,0.7434993982315063,0.7434994578683753
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,LOCF,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed3,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Linear interpolation,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,EvidenceDiff-Mal,1.2970912456512451,0.6073614358901978,0.4835318000768029
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,DAE,1.2489759922027588,0.6408758163452148,0.6347951026761987
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,GAIN,1.3875027894973755,0.8856226801872253,0.6988880468895888
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MIWAE,1.321399450302124,0.6104147434234619,0.5312046992192175
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,not-MIWAE,1.3764002323150635,0.6682476997375488,0.5826921723902051
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Mean,1.2604560852050781,0.6863848567008972,0.6863848083930866
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Median,1.319301962852478,0.5647008419036865,0.5647009172562353
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,kNN,1.2605377435684204,0.6898384094238281,0.6898384186236508
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MissForest,1.260217547416687,0.6382218599319458,0.6382218756817398
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,LOCF,1.362858533859253,0.6502796411514282,0.6502796178508808
+seed3,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Linear interpolation,1.362858533859253,0.6502796411514282,0.6502796178508808
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,EvidenceDiff-Mal,0.6482775211334229,0.29347455501556396,0.23194570965675834
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,DAE,0.6494114398956299,0.3810855448246002,0.375198238354475
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,GAIN,0.9135847091674805,0.695094108581543,0.5122882514654575
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MIWAE,0.6901195645332336,0.30200669169425964,0.2589950155187123
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,not-MIWAE,0.7265108823776245,0.30535680055618286,0.23593491540059253
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Mean,0.6840999722480774,0.4262353181838989,0.4262353098688534
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Median,0.6408129334449768,0.2140839844942093,0.21408398436815923
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,kNN,0.68230140209198,0.4236658215522766,0.42366578864554566
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,MissForest,0.7113937735557556,0.4571528136730194,0.45715280047523743
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,LOCF,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed4,malware/revil/inf1/data.yml,T1685,anchored (logging continued),2187,Linear interpolation,0.6675523519515991,0.24618327617645264,0.24618329617412438
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,EvidenceDiff-Mal,1.396798849105835,0.7396461963653564,0.6116249283746602
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,DAE,1.4773998260498047,0.8413445949554443,0.792468290498669
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,GAIN,1.6859852075576782,1.046072244644165,0.9765621894687107
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MIWAE,2.6130080223083496,1.0026499032974243,0.9208108634829579
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,not-MIWAE,2.066077709197998,0.9480839371681213,0.9050076756933304
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Mean,1.6326559782028198,0.7702498435974121,0.7702498397134387
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Median,1.6737691164016724,0.7715027332305908,0.7715026763599173
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,kNN,1.4391930103302002,0.7207658290863037,0.7207658304185212
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,MissForest,1.5054987668991089,0.7422084808349609,0.7422085340346165
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,LOCF,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed4,apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml,T1685.005,confirmed,8786,Linear interpolation,1.5049493312835693,0.600421130657196,0.6004210763508927
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,EvidenceDiff-Mal,1.2870129346847534,0.6000298857688904,0.48848939963890814
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,DAE,1.2469767332077026,0.6486480832099915,0.6427051217352768
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,GAIN,1.3717674016952515,0.8998188376426697,0.7045189366544566
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MIWAE,1.347454309463501,0.6416486501693726,0.5509908962083919
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,not-MIWAE,1.351689100265503,0.6294904947280884,0.5522498551118202
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Mean,1.2604560852050781,0.6863848567008972,0.6863848083930866
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Median,1.319301962852478,0.5647008419036865,0.5647009172562353
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,kNN,1.2611548900604248,0.6853281259536743,0.6853281558325438
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,MissForest,1.269324779510498,0.7085398435592651,0.7085397986440959
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,LOCF,1.362858533859253,0.6502796411514282,0.6502796178508808
+seed4,malware/clop/clop_b/clop_b.yml,T1685.005,unconfirmed (no clearing event),1971,Linear interpolation,1.362858533859253,0.6502796411514282,0.6502796178508808

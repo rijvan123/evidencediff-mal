@@ -1,0 +1,105 @@
+{
+ "title": "Table 4. Comparison of EvidenceDiff-Mal with published reconstruction and imputation methods.",
+ "columns": [
+  "Method (venue, year)",
+  "Family",
+  "Basis of values",
+  "NRMSE at 50% loss (E1 / E2 / E3)",
+  "CRPS at 50% loss (E1 / E2 / E3)",
+  "Recovery ratio R (E1 / E2 / E3)",
+  "Uncertainty, provenance, remarks"
+ ],
+ "rows": [
+  [
+   "EvidenceDiff-Mal (this work)",
+   "Mask-conditioned denoising diffusion",
+   "Measured here; seeds 0–2",
+   "1.279 / 0.861 / 0.726",
+   "0.356 / 0.242 / 0.180",
+   "n.s.‡ / 0.986 / 0.755",
+   "Conformal intervals and prediction sets; abstention; hash-chained ledger; outputs labelled inferred"
+  ],
+  [
+   "Strongest S5 baseline (E1 kNN; E2 kNN; E3 DAE)",
+   "Classical or deep imputation",
+   "Measured here; seeds 0–2",
+   "1.374 / 0.797 / 0.653",
+   "0.482 / 0.244 / 0.203",
+   "n.s.‡ / 0.991 / 0.812",
+   "No calibration or provenance"
+  ],
+  [
+   "GAIN, original code (ICML, 2018) [GAIN]",
+   "Generative adversarial imputation",
+   "Measured here; original code; seeds 0–2",
+   "1.721 / 1.784 / 3.493",
+   "0.708 / 0.980 / 2.144",
+   "n.s.‡ / 0.764 / 0.484",
+   "No uncertainty; diverged in every run (non-finite after 70–7,551 iterations); lowest-training-loss state used (50–7,450)"
+  ],
+  [
+   "MIWAE, original code (ICML, 2019) [MIWAE]",
+   "Importance-weighted variational autoencoder",
+   "Measured here; authors' code; seeds 0–2",
+   "1.621 / 1.119 / 0.763",
+   "0.484 / 0.351 / 0.192",
+   "n.s.‡ / 0.989 / 0.700",
+   "Multiple imputation (importance resampling); no calibration"
+  ],
+  [
+   "CSDI, original code (NeurIPS, 2021) [CSDI]",
+   "Conditional score-based diffusion",
+   "Measured here; original code; E2, seed 0†",
+   "— / 1.132 / —",
+   "— / 0.362 / —",
+   "— / 0.995 / —",
+   "Probabilistic samples; no calibration"
+  ],
+  [
+   "MTabGen (ACM TKDD, 2025) [MTabGen]",
+   "Transformer-conditioned diffusion",
+   "Reported",
+   "Tabular benchmarks; one diffusion model for imputation and synthesis via dynamic masking (reported). Not run here.",
+   "",
+   "",
+   "No forensic provenance"
+  ],
+  [
+   "DMDI, Tahir et al. (Cyber Secur. Appl., 2025) [DMDI]",
+   "Stacked denoising autoencoder with gradient boosting",
+   "Reported",
+   "Intrusion-detection data (NSL-KDD, UNSW-NB15) with randomly simulated missing values; classifier performance improved after imputation (reported).",
+   "",
+   "",
+   "Random (MCAR-type) loss only"
+  ],
+  [
+   "Janecek et al. (IEEE/ACM ICSE, 2025) [Janecek]",
+   "Diffusion (DiffWave, SSSD-S4, CSDI-S4)",
+   "Reported",
+   "Kernel traces from nine Phoronix suites, events lost to buffer overflow; SSSD-S4 best by accuracy, perfect rate and ROUGE-L (reported).",
+   "",
+   "",
+   "Benign loss; no intervals"
+  ],
+  [
+   "HunterAgent (arXiv preprint, 2026) [HunterAgent]",
+   "Neuro-symbolic agent with graph search",
+   "Reported (not peer reviewed)",
+   "Attack-trace reconstruction under anti-forensics: mean F1 86.1%; precision ≥ 84% under 70% targeted log wiping; 95.7% of investigations halt safely (reported).",
+   "",
+   "",
+   "Verified and inferred layers, halting; no calibration"
+  ],
+  [
+   "Complete evidence (upper bound) [MOTIF, MeMalDet]",
+   "—",
+   "Measured here and reported",
+   "Our detectors on complete test evidence: E1 tactic macro ROC-AUC 0.573, E2 ROC-AUC 1.0000, E3 family accuracy 0.311 (measured; R = 1 by definition). MOTIF LightGBM baseline: family accuracy 0.724 (s.d. 0.021), five-fold stratified cross-validation over 2,964 files from 323 families (reported). MeMalDet: complete memory evidence under temporal evaluation on the D2 data (reported; figures not restated).",
+   "",
+   "",
+   "Reference, not a competitor"
+  ]
+ ],
+ "notes": "Measured rows use the S5 protocol unchanged: the same training evidence (25 or 15 mask sets of training-period records), the same masked test evidence (test masks bit-identical to S5, checked against the S5 evidence-ledger hashes), K = 10 reconstructions per record and the fixed S5 downstream detectors. Values are means over the 50% settings of all mask families (E1 13, E2 11, E3 11) and over seeds 0–2; 95% confidence intervals (CIs) and paired bootstrap tests are given in Supplementary Table S2b; the CSDI values cover its seven settings (MCAR and the six memory technique masks), on which EvidenceDiff-Mal reaches the values given in Supplementary Table S2c. NRMSE, normalised root-mean-square error of the posterior median (z-scale); CRPS, continuous ranked probability score; R, recovery ratio of the downstream metric (ratio of means over settings; E1 tactic macro ROC-AUC, E2 malicious-versus-benign ROC-AUC, E3 family accuracy); ROC-AUC, area under the receiver operating characteristic curve. ‡n.s., not shown: complete and degraded E1 evidence differ by only 0.011 in tactic macro ROC-AUC on average, which makes the E1 recovery ratio unstable (Table 3). †CSDI was run with 32 channels and 2 residual layers (original 64 and 4) and on the memory modality and seed 0 only, because sampling cost about 3–6 CPU-minutes per test setting on two virtual CPUs; feature attention over the 2,381 static features was not feasible. Reported rows come from other data and protocols and are not ranked against measured rows. GAIN, generative adversarial imputation nets; MIWAE, missing-data importance-weighted autoencoder; CSDI, conditional score-based diffusion models for imputation; DMDI, deep-learning-based missing-data imputation; MOTIF, malware reference dataset with ground-truth family labels; S5, Stage-5 baselines of Table 3. Bracketed names stand for the reference numbers assigned in the manuscript."
+}

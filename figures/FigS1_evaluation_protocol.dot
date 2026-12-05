@@ -1,0 +1,12 @@
+digraph G { rankdir=TB; graph [fontname="Helvetica", fontsize=10, nodesep=0.25, ranksep=0.35];
+node [shape=box, style="rounded", fontname="Helvetica", fontsize=9, penwidth=1.2];
+edge [fontname="Helvetica", fontsize=8, penwidth=1.1];
+data [label="Complete records\nD1 (E1), D2 (E2), D4 (E3)\nD3 for cross-source test"];
+split [label="Splits\ntime-based (E1, E2)\ngroup-aware (E3)\ncalibration hold-out"];
+mask [label="Mask and tamper generators\nMCAR / MAR / MNAR, 10–90%\nATT&CK v20.1 technique masks\nmatched for benign and malicious"];
+replay [label="Replays of real D1 incidents\n(destroyed events removed)", style="rounded,dashed"];
+recon [label="Reconstruction methods\nR0 native missing values\nR1 classical, R2 deep generative\nEvidenceDiff-Mal (K samples)"];
+score [label="Scoring on masked cells\nwith known true values\nNRMSE, MAE, CRPS, coverage"];
+down [label="Fixed detectors\n(same for every method)\nfindings, recovery ratio,\nstability, false insertions"];
+stats [label="Statistics\nbootstrap 95% CI, Wilcoxon,\nDeLong, Holm correction"];
+data -> split -> mask -> recon; replay -> recon; recon -> score -> stats; recon -> down -> stats; }

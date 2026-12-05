@@ -1,0 +1,20 @@
+{
+ "ledger": "dry_run_ledger.jsonl",
+ "original": [
+  true,
+  "16 entries, 3 signed roots"
+ ],
+ "altered digest": [
+  false,
+  "chain break at line 10"
+ ],
+ "deleted entry": [
+  false,
+  "chain break at line 2"
+ ],
+ "relabel inferred as observed": [
+  false,
+  "chain break at line 1"
+ ],
+ "all tampering detected": true
+}

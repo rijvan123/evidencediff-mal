@@ -1,0 +1,504 @@
+{
+ "modality": "E2",
+ "K": 10,
+ "S": 50,
+ "epochs": 20,
+ "alpha": 0.1,
+ "phi": 0.05,
+ "delta": 0.1,
+ "note": "dry run on a 5% time-stratified subset: checks the pipeline and its cost; not results",
+ "subset": {
+  "fit_rows": 626,
+  "calibration_rows": 207,
+  "test_rows": 2048,
+  "strata": "records sampled per malware year x class (benign records carry no year)"
+ },
+ "downstream": {
+  "metric": "ROC-AUC (benign versus malicious)",
+  "fit_seconds": 0.1
+ },
+ "parameters": {
+  "EvidenceDiff-Mal": 194935
+ },
+ "epoch_seconds": {
+  "EvidenceDiff-Mal": 0.008,
+  "DAE": 0.007,
+  "GAIN": 0.011,
+  "MIWAE": 0.1,
+  "not-MIWAE": 0.104
+ },
+ "epoch_seconds_per_1000_records": {
+  "EvidenceDiff-Mal": 0.0129,
+  "DAE": 0.011,
+  "GAIN": 0.0181,
+  "MIWAE": 0.1597,
+  "not-MIWAE": 0.166
+ },
+ "classical_fit_seconds": 2.31,
+ "complete_evidence_metric": 0.99990365822134,
+ "families": {
+  "mcar_cell": {
+   "imposed_cell_share": 0.49963600852272727,
+   "tampered_cells": 0,
+   "metric_complete": 0.99990365822134,
+   "metric_floor": 0.9940525644559886,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 0.7413773536682129,
+     "mae": 0.4402660131454468,
+     "n_cells": 56279,
+     "crps": 0.3388767619443869,
+     "metric": 0.9485181966726793,
+     "recovery_ratio": -7.78219758721887,
+     "sampling_seconds": 1.94
+    },
+    "DAE": {
+     "nrmse": 0.7864323854446411,
+     "mae": 0.44836270809173584,
+     "n_cells": 56279,
+     "crps": 0.42863887821452856,
+     "metric": 0.9866809875700028,
+     "recovery_ratio": -1.259863058363248,
+     "sampling_seconds": 0.1
+    },
+    "GAIN": {
+     "nrmse": 0.6740928888320923,
+     "mae": 0.39048299193382263,
+     "n_cells": 56279,
+     "crps": 0.3241042593119728,
+     "metric": 0.9977288141090149,
+     "recovery_ratio": 0.6283012716008963,
+     "sampling_seconds": 0.03
+    },
+    "MIWAE": {
+     "nrmse": 0.9198608994483948,
+     "mae": 0.45079630613327026,
+     "n_cells": 56279,
+     "crps": 0.3980387103624233,
+     "metric": 0.9801803022079438,
+     "recovery_ratio": -2.3708835996087543,
+     "sampling_seconds": 0.23
+    },
+    "not-MIWAE": {
+     "nrmse": 0.8994667530059814,
+     "mae": 0.4422077238559723,
+     "n_cells": 56279,
+     "crps": 0.3941313575064635,
+     "metric": 0.9850174225998735,
+     "recovery_ratio": -1.5441799804369452,
+     "sampling_seconds": 0.23
+    },
+    "Mean": {
+     "nrmse": 0.9818050265312195,
+     "mae": 0.6219112873077393,
+     "n_cells": 56279,
+     "crps": 0.6219113484754819,
+     "metric": 0.9940554260929784,
+     "recovery_ratio": 0.0004890772741945667,
+     "sampling_seconds": 0.01
+    },
+    "Median": {
+     "nrmse": 1.025175929069519,
+     "mae": 0.60678631067276,
+     "n_cells": 56279,
+     "crps": 0.6067862882353807,
+     "metric": 0.9934005881617893,
+     "recovery_ratio": -0.11142810564069994,
+     "sampling_seconds": 0.01
+    },
+    "kNN": {
+     "nrmse": 0.43199804425239563,
+     "mae": 0.11638493090867996,
+     "n_cells": 56279,
+     "crps": 0.11638493109111271,
+     "metric": 0.9998216246276295,
+     "recovery_ratio": 0.9859797848059987,
+     "sampling_seconds": 0.26
+    },
+    "MICE": {
+     "nrmse": 0.7346353530883789,
+     "mae": 0.2834721505641937,
+     "n_cells": 56279,
+     "crps": 0.24125100122822643,
+     "metric": 0.991053568890572,
+     "recovery_ratio": -0.5125529833713892,
+     "sampling_seconds": 7.42
+    },
+    "MissForest": {
+     "nrmse": 0.5911033749580383,
+     "mae": 0.290556401014328,
+     "n_cells": 56279,
+     "crps": 0.29055640464914245,
+     "metric": 0.999247389471656,
+     "recovery_ratio": 0.8878382784480082,
+     "sampling_seconds": 0.13
+    }
+   },
+   "metric_native_nan": 0.9999589832031448,
+   "conformal": {
+    "coverage": 0.8884841592778834,
+    "width": 1.7301313877105713,
+    "nominal": 0.9,
+    "groups": 9
+   },
+   "abstention": {
+    "tau": -Infinity,
+    "accepted_share_cal": 0.0,
+    "accepted_share_test": 0.0,
+    "false_insertion_rate_accepted": 0.0,
+    "false_insertion_rate_all": 0.11921296296296297,
+    "mean_stability": 0.8267578124999999,
+    "share_stable_ge_0.8": 0.60400390625
+   },
+   "ledger_entry": "e1aaef939b68945d6fd5eb6cebaea41e69fad4b8ca27eb249761ea645b480a08"
+  },
+  "mnar_cell": {
+   "imposed_cell_share": 0.5016335227272727,
+   "tampered_cells": 0,
+   "metric_complete": 0.99990365822134,
+   "metric_floor": 0.9992826829945314,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 0.9520524740219116,
+     "mae": 0.5461381077766418,
+     "n_cells": 56504,
+     "crps": 0.4128074396741238,
+     "metric": 0.9611446929511203,
+     "recovery_ratio": -61.41628264208754,
+     "sampling_seconds": 1.95
+    },
+    "DAE": {
+     "nrmse": 0.9606428742408752,
+     "mae": 0.4979069232940674,
+     "n_cells": 56504,
+     "crps": 0.4812952106654821,
+     "metric": 0.9991205235651037,
+     "recovery_ratio": -0.26113671274947314,
+     "sampling_seconds": 0.14
+    },
+    "GAIN": {
+     "nrmse": 1.0253182649612427,
+     "mae": 0.5558174848556519,
+     "n_cells": 56504,
+     "crps": 0.4841039824395232,
+     "metric": 0.9987828504002952,
+     "recovery_ratio": -0.804915514592988,
+     "sampling_seconds": 0.04
+    },
+    "MIWAE": {
+     "nrmse": 1.092132806777954,
+     "mae": 0.5576722621917725,
+     "n_cells": 56504,
+     "crps": 0.4995512972996622,
+     "metric": 0.9785138756008246,
+     "recovery_ratio": -33.44546850998358,
+     "sampling_seconds": 0.21
+    },
+    "not-MIWAE": {
+     "nrmse": 1.0948952436447144,
+     "mae": 0.5609931349754333,
+     "n_cells": 56504,
+     "crps": 0.5040388550715262,
+     "metric": 0.9875509252149328,
+     "recovery_ratio": -18.892473118278946,
+     "sampling_seconds": 0.23
+    },
+    "Mean": {
+     "nrmse": 1.1074329614639282,
+     "mae": 0.6702203750610352,
+     "n_cells": 56504,
+     "crps": 0.6702203363665201,
+     "metric": 0.9992826829945315,
+     "recovery_ratio": 1.7878700738690866e-13,
+     "sampling_seconds": 0.01
+    },
+    "Median": {
+     "nrmse": 1.2440687417984009,
+     "mae": 0.767198383808136,
+     "n_cells": 56504,
+     "crps": 0.7671983937938444,
+     "metric": 0.9617332362920434,
+     "recovery_ratio": -60.46850998463726,
+     "sampling_seconds": 0.01
+    },
+    "kNN": {
+     "nrmse": 0.7514194846153259,
+     "mae": 0.2022394835948944,
+     "n_cells": 56504,
+     "crps": 0.20223947950461743,
+     "metric": 0.9997195595749896,
+     "recovery_ratio": 0.7035330261135705,
+     "sampling_seconds": 0.24
+    },
+    "MICE": {
+     "nrmse": 1.057879090309143,
+     "mae": 0.5309390425682068,
+     "n_cells": 56504,
+     "crps": 0.47972971216097193,
+     "metric": 0.9948099443793157,
+     "recovery_ratio": -7.202764976958298,
+     "sampling_seconds": 7.25
+    },
+    "MissForest": {
+     "nrmse": 1.0244755744934082,
+     "mae": 0.516691267490387,
+     "n_cells": 56504,
+     "crps": 0.5166912951952376,
+     "metric": 0.9993799786521881,
+     "recovery_ratio": 0.1566820276498627,
+     "sampling_seconds": 0.11
+    }
+   },
+   "metric_native_nan": 0.9999341823492323,
+   "conformal": {
+    "coverage": 0.8880256265043183,
+    "width": 2.0879406929016113,
+    "nominal": 0.9,
+    "groups": 9
+   },
+   "abstention": {
+    "tau": -Infinity,
+    "accepted_share_cal": 0.0,
+    "accepted_share_test": 0.0,
+    "false_insertion_rate_accepted": 0.0,
+    "false_insertion_rate_all": 0.06296296296296296,
+    "mean_stability": 0.83642578125,
+    "share_stable_ge_0.8": 0.6376953125
+   },
+   "ledger_entry": "14d24114e7f553abc63d9e9fa432f84411653b9b04344a99f81b2d7be79bc4b6"
+  },
+  "T1014/tamper": {
+   "imposed_cell_share": 0.1647549715909091,
+   "tampered_cells": 18558,
+   "metric_complete": 0.99990365822134,
+   "metric_floor": 0.99990079658435,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 0.9680209755897522,
+     "mae": 0.6566497683525085,
+     "n_cells": 18558,
+     "crps": 0.4710465365678478,
+     "metric": 0.9999003196448517,
+     "recovery_ratio": -0.1666666666731328,
+     "sampling_seconds": 1.92
+    },
+    "DAE": {
+     "nrmse": 0.834478497505188,
+     "mae": 0.5326265096664429,
+     "n_cells": 18558,
+     "crps": 0.5066258590659469,
+     "metric": 0.9999022274028451,
+     "recovery_ratio": 0.5000000000193984,
+     "sampling_seconds": 0.09
+    },
+    "GAIN": {
+     "nrmse": 0.8809202909469604,
+     "mae": 0.5604443550109863,
+     "n_cells": 18558,
+     "crps": 0.4780194482418907,
+     "metric": 0.9999036582213399,
+     "recovery_ratio": 0.9999999999612033,
+     "sampling_seconds": 0.03
+    },
+    "MIWAE": {
+     "nrmse": 0.9993631839752197,
+     "mae": 0.5745576620101929,
+     "n_cells": 18558,
+     "crps": 0.5226060311617521,
+     "metric": 0.9999012735238485,
+     "recovery_ratio": 0.1666666667119296,
+     "sampling_seconds": 0.18
+    },
+    "not-MIWAE": {
+     "nrmse": 0.9821977019309998,
+     "mae": 0.5646441578865051,
+     "n_cells": 18558,
+     "crps": 0.5098803544910463,
+     "metric": 0.9999003196448518,
+     "recovery_ratio": -0.16666666663433602,
+     "sampling_seconds": 0.22
+    },
+    "Mean": {
+     "nrmse": 0.8865212202072144,
+     "mae": 0.5610995888710022,
+     "n_cells": 18558,
+     "crps": 0.561099589822248,
+     "metric": 0.99990079658435,
+     "recovery_ratio": 0.0,
+     "sampling_seconds": 0.0
+    },
+    "Median": {
+     "nrmse": 0.9109377264976501,
+     "mae": 0.5177013874053955,
+     "n_cells": 18558,
+     "crps": 0.5177013766506723,
+     "metric": 0.99990079658435,
+     "recovery_ratio": 0.0,
+     "sampling_seconds": 0.0
+    },
+    "kNN": {
+     "nrmse": 0.6470047831535339,
+     "mae": 0.3172746002674103,
+     "n_cells": 18558,
+     "crps": 0.31727459484969256,
+     "metric": 0.99990365822134,
+     "recovery_ratio": 1.0,
+     "sampling_seconds": 0.09
+    },
+    "MICE": {
+     "nrmse": 0.8830533623695374,
+     "mae": 0.5667811036109924,
+     "n_cells": 18558,
+     "crps": 0.5415141375690964,
+     "metric": 0.99990365822134,
+     "recovery_ratio": 1.0,
+     "sampling_seconds": 2.32
+    },
+    "MissForest": {
+     "nrmse": 0.8884595632553101,
+     "mae": 0.5547497868537903,
+     "n_cells": 18558,
+     "crps": 0.5547498198617934,
+     "metric": 0.99990365822134,
+     "recovery_ratio": 1.0,
+     "sampling_seconds": 0.03
+    }
+   },
+   "metric_native_nan": 0.9999389517442153,
+   "conformal": {
+    "coverage": 0.867765923052053,
+    "width": 2.3811891078948975,
+    "nominal": 0.9,
+    "groups": 3
+   },
+   "abstention": {
+    "tau": 1.5197518666585286,
+    "accepted_share_cal": 1.0,
+    "accepted_share_test": 0.9970703125,
+    "false_insertion_rate_accepted": 0.0,
+    "false_insertion_rate_all": 0.0,
+    "mean_stability": 1.0,
+    "share_stable_ge_0.8": 1.0
+   },
+   "ledger_entry": "710456e1617f2e63b6967649fe1e1cd33849156df09d64af9d0ae81c4e717c6c"
+  },
+  "T1055.012/missing": {
+   "imposed_cell_share": 0.1100497159090909,
+   "tampered_cells": 0,
+   "metric_complete": 0.99990365822134,
+   "metric_floor": 0.9999174894667912,
+   "models": {
+    "EvidenceDiff-Mal": {
+     "nrmse": 1.057829737663269,
+     "mae": 0.569467306137085,
+     "n_cells": 12396,
+     "crps": 0.4373715153585334,
+     "metric": 0.9995464305371007,
+     "recovery_ratio": 26.82758620691233,
+     "sampling_seconds": 1.81
+    },
+    "DAE": {
+     "nrmse": 1.006662368774414,
+     "mae": 0.5308968424797058,
+     "n_cells": 12396,
+     "crps": 0.49640774979339536,
+     "metric": 0.9999241666197676,
+     "recovery_ratio": -0.4827586206888248,
+     "sampling_seconds": 0.09
+    },
+    "GAIN": {
+     "nrmse": 0.9829127788543701,
+     "mae": 0.4149639904499054,
+     "n_cells": 12396,
+     "crps": 0.3538647703790169,
+     "metric": 0.9999193972247845,
+     "recovery_ratio": -0.13793103448940158,
+     "sampling_seconds": 0.03
+    },
+    "MIWAE": {
+     "nrmse": 1.1228859424591064,
+     "mae": 0.49222633242607117,
+     "n_cells": 12396,
+     "crps": 0.4567097150398921,
+     "metric": 0.999766776585323,
+     "recovery_ratio": 10.896551724149003,
+     "sampling_seconds": 0.21
+    },
+    "not-MIWAE": {
+     "nrmse": 1.1235194206237793,
+     "mae": 0.4954693019390106,
+     "n_cells": 12396,
+     "crps": 0.4621989232089209,
+     "metric": 0.9996532649847236,
+     "recovery_ratio": 19.103448275875078,
+     "sampling_seconds": 0.23
+    },
+    "Mean": {
+     "nrmse": 1.1988459825515747,
+     "mae": 0.6791156530380249,
+     "n_cells": 12396,
+     "crps": 0.6791156103656582,
+     "metric": 0.9999174894667912,
+     "recovery_ratio": -0.0,
+     "sampling_seconds": 0.0
+    },
+    "Median": {
+     "nrmse": 1.2322862148284912,
+     "mae": 0.6702010631561279,
+     "n_cells": 12396,
+     "crps": 0.6702010848055461,
+     "metric": 0.9999089045558216,
+     "recovery_ratio": 0.6206896551621726,
+     "sampling_seconds": 0.0
+    },
+    "kNN": {
+     "nrmse": 0.9029331803321838,
+     "mae": 0.26163390278816223,
+     "n_cells": 12396,
+     "crps": 0.2616339052678199,
+     "metric": 0.9998984118868585,
+     "recovery_ratio": 1.3793103448298005,
+     "sampling_seconds": 0.07
+    },
+    "MICE": {
+     "nrmse": 1.1211540699005127,
+     "mae": 0.6132444739341736,
+     "n_cells": 12396,
+     "crps": 0.5512893623573208,
+     "metric": 0.9999193972247844,
+     "recovery_ratio": -0.13793103448137467,
+     "sampling_seconds": 1.62
+    },
+    "MissForest": {
+     "nrmse": 1.0829747915267944,
+     "mae": 0.4992668628692627,
+     "n_cells": 12396,
+     "crps": 0.4992668812543785,
+     "metric": 0.9999089045558214,
+     "recovery_ratio": 0.6206896551782264,
+     "sampling_seconds": 0.03
+    }
+   },
+   "metric_native_nan": 0.9999179664062895,
+   "conformal": {
+    "coverage": 0.8812520167796063,
+    "width": 1.9953557252883911,
+    "nominal": 0.9,
+    "groups": 3
+   },
+   "abstention": {
+    "tau": 1.1698520978291829,
+    "accepted_share_cal": 1.0,
+    "accepted_share_test": 0.990234375,
+    "false_insertion_rate_accepted": 0.0,
+    "false_insertion_rate_all": 0.0,
+    "mean_stability": 1.0,
+    "share_stable_ge_0.8": 1.0
+   },
+   "ledger_entry": "c24ccdd86c67a8dc7880e1603207f95550ea63e07ec49128293b734095b1afe4"
+  }
+ },
+ "sampling_ms_per_record_all_K": 0.93,
+ "peak_rss_GB": 0.876,
+ "wall_seconds": 45.3
+}

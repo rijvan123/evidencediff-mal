@@ -1,0 +1,16 @@
+{
+ "ledger": "evidence_ledger.jsonl",
+ "original": [
+  true,
+  "2666 entries, 3 signed roots"
+ ],
+ "altered digest": [
+  false,
+  "chain break at line 1335"
+ ],
+ "deleted entry": [
+  false,
+  "chain break at line 2"
+ ],
+ "all tampering detected": true
+}

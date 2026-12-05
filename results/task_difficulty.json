@@ -1,0 +1,37 @@
+{
+ "E2 detection (natural mix)": {
+  "roc_auc": 0.9999993922282582,
+  "pr_auc": 0.9999993735559674,
+  "tpr_at_fpr_1pct": 1.0
+ },
+ "E2 detection (1% malicious stream)": {
+  "roc_auc": 1.0,
+  "pr_auc": 1.0,
+  "tpr_at_fpr_1pct": 1.0,
+  "tpr_at_fpr_0.1pct": 1.0,
+  "n": 20995
+ },
+ "E2 category attribution (malicious records)": {
+  "macro_f1": 0.2999514258752309,
+  "accuracy": 0.30740648996779785,
+  "classes_train": 3,
+  "classes_test": 3
+ },
+ "E2 family attribution (malicious records)": {
+  "macro_f1": 0.08833327416907873,
+  "accuracy": 0.09214763438196681,
+  "classes_train": 15,
+  "classes_test": 14
+ },
+ "E1 tactic attribution (incident level)": {
+  "macro_roc_auc": 0.6054503541457598,
+  "n_tactics_scored": 10,
+  "test_incidents": 44
+ },
+ "E3 family attribution (closed set)": {
+  "accuracy": 0.3176470588235294,
+  "macro_f1": 0.12652777777777777,
+  "test_files": 170,
+  "families": 135
+ }
+}

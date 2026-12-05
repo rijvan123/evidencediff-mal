@@ -1,0 +1,287 @@
+{
+ "title": "EvidenceDiff-Mal case-study report (inferred evidence is labelled and never replaces acquired evidence)",
+ "E1": {
+  "incident": "apt_simulations/ActiveMQ_exploit_Lockbit_Ransomware/activemq_exploit_lockbit_ransomware.yml",
+  "technique": "T1685.005",
+  "channel": "security",
+  "windows": 451,
+  "destroyed_windows": 382,
+  "gap_detection": "clearing event 1102 found in the observed Security log; Security events before it are missing",
+  "observed_security_events": 968,
+  "inferred_security_events_median": 2235,
+  "inferred_security_events_range_over_samples": [
+   2075,
+   2272
+  ],
+  "forwarded_copy_security_events_destroyed_span": 15978,
+  "cell_conformal_coverage": 0.707830639653995,
+  "tactic_scores": [
+   {
+    "tactic": "TA0001",
+    "observed_only": 0.012034634802713442,
+    "inferred_median": 0.01130378046589674,
+    "inferred_5_95": [
+     0.00833540265054306,
+     0.013109075746944473
+    ],
+    "complete_forwarded": 0.018218902859846512,
+    "label": null
+   },
+   {
+    "tactic": "TA0002",
+    "observed_only": 0.1321554932378581,
+    "inferred_median": 0.03270919114929428,
+    "inferred_5_95": [
+     0.031015722437252768,
+     0.035000095418809156
+    ],
+    "complete_forwarded": 0.0060153038889338645,
+    "label": null
+   },
+   {
+    "tactic": "TA0003",
+    "observed_only": 0.2463625793304516,
+    "inferred_median": 0.08602154647810117,
+    "inferred_5_95": [
+     0.08221133871799988,
+     0.08972339291063584
+    ],
+    "complete_forwarded": 0.09731835603444727,
+    "label": null
+   },
+   {
+    "tactic": "TA0004",
+    "observed_only": 0.08058506829623588,
+    "inferred_median": 0.12306676135985055,
+    "inferred_5_95": [
+     0.11506017580701601,
+     0.12590405607347102
+    ],
+    "complete_forwarded": 0.12461433151381837,
+    "label": null
+   },
+   {
+    "tactic": "TA0005",
+    "observed_only": 0.061712097052469446,
+    "inferred_median": 0.1762476761067296,
+    "inferred_5_95": [
+     0.16883856120697288,
+     0.18199601328716908
+    ],
+    "complete_forwarded": 0.07599651624340537,
+    "label": null
+   },
+   {
+    "tactic": "TA0006",
+    "observed_only": 0.029072977812397427,
+    "inferred_median": 0.15806723251977028,
+    "inferred_5_95": [
+     0.14418961276501058,
+     0.1635564724125705
+    ],
+    "complete_forwarded": 0.049012017782628016,
+    "label": null
+   },
+   {
+    "tactic": "TA0007",
+    "observed_only": 0.03193264903286285,
+    "inferred_median": 0.006122688354057874,
+    "inferred_5_95": [
+     0.005520778835710948,
+     0.006626097721530625
+    ],
+    "complete_forwarded": 0.0045929320189586065,
+    "label": null
+   },
+   {
+    "tactic": "TA0008",
+    "observed_only": 0.001362204647714518,
+    "inferred_median": 0.0006153689029202863,
+    "inferred_5_95": [
+     0.0005232679888353408,
+     0.0013865407052550923
+    ],
+    "complete_forwarded": 0.0003728674279671651,
+    "label": null
+   },
+   {
+    "tactic": "TA0040",
+    "observed_only": 0.0013490888194121575,
+    "inferred_median": 0.0006570363135828037,
+    "inferred_5_95": [
+     0.0005294969958009673,
+     0.000994023889573626
+    ],
+    "complete_forwarded": 0.0005897191028681206,
+    "label": null
+   },
+   {
+    "tactic": "TA0112",
+    "observed_only": 0.2908688179853178,
+    "inferred_median": 0.10245418176619592,
+    "inferred_5_95": [
+     0.09876931712710184,
+     0.10800374039693554
+    ],
+    "complete_forwarded": 0.04273001560871481,
+    "label": null
+   }
+  ],
+  "dependence_on_inferred_mean": 0.458841869667319,
+  "abstention_setting_T1685.005@0.5": {
+   "tau": -Infinity,
+   "accepted_test": 0.0,
+   "unit_fir_accepted": NaN
+  }
+ },
+ "E2": {
+  "record": 12,
+  "class": "malicious",
+  "family": "Ako",
+  "technique": "T1014 Rootkit (plugin groups lost)",
+  "lost_features": 18,
+  "lost_groups": [
+   "callbacks",
+   "modules",
+   "psxview"
+  ],
+  "inferred_examples": [
+   {
+    "feature": "psxview.not_in_pslist",
+    "inferred_median": 1.3436750173568726,
+    "interval_90": [
+     0.05220913887023926,
+     2.635140895843506
+    ],
+    "acquired_before_loss": 0.0
+   },
+   {
+    "feature": "psxview.not_in_eprocess_pool",
+    "inferred_median": 0.0,
+    "interval_90": [
+     0.0,
+     0.002179133938625455
+    ],
+    "acquired_before_loss": 0.0
+   },
+   {
+    "feature": "psxview.not_in_ethread_pool",
+    "inferred_median": 1.3549442291259766,
+    "interval_90": [
+     0.1306912899017334,
+     2.5791969299316406
+    ],
+    "acquired_before_loss": 0.6931471824645996
+   },
+   {
+    "feature": "psxview.not_in_pspcid_list",
+    "inferred_median": 1.3698009252548218,
+    "interval_90": [
+     0.14900141954421997,
+     2.5906004905700684
+    ],
+    "acquired_before_loss": 0.0
+   },
+   {
+    "feature": "psxview.not_in_csrss_handles",
+    "inferred_median": 2.0774002075195312,
+    "interval_90": [
+     1.6094379425048828,
+     2.6418871879577637
+    ],
+    "acquired_before_loss": 1.7917594909667969
+   }
+  ],
+  "detection_probability": {
+   "observed_only": 0.9998297159928924,
+   "inferred_median": 0.9999053942822664,
+   "inferred_range": [
+    0.9997559192950664,
+    0.9999635839030264
+   ],
+   "complete": 0.9999629788707267
+  },
+  "note": "D2 benign-versus-malicious detection is a capture artefact (S4); the record illustrates the report format only"
+ },
+ "E3": {
+  "file": 167,
+  "true_family": "181",
+  "technique": "T1027.002 Software Packing (feature groups lost)",
+  "lost_features": 1639,
+  "lost_groups": [
+   "imports",
+   "section",
+   "strings"
+  ],
+  "top3_observed_only": [
+   [
+    "356",
+    0.21452276408672333
+   ],
+   [
+    "446",
+    0.1955065280199051
+   ],
+   [
+    "261",
+    0.14073435962200165
+   ]
+  ],
+  "top3_inferred_mean_over_K": [
+   [
+    "285",
+    0.08119617402553558
+   ],
+   [
+    "181",
+    0.06322847306728363
+   ],
+   [
+    "74",
+    0.06161534786224365
+   ]
+  ],
+  "top3_complete": [
+   [
+    "181",
+    0.22184044122695923
+   ],
+   [
+    "349",
+    0.11612206697463989
+   ],
+   [
+    "416",
+    0.0715324729681015
+   ]
+  ],
+  "finding_stability": 0.3,
+  "modal_family_over_K": "285",
+  "record_interval_width": 0.05690612699870586,
+  "risk_controlled_threshold_tau": 0.054222180481143224,
+  "decision": "abstain: report the reconstruction as too uncertain to support a family finding"
+ },
+ "ledger": {
+  "entries": 12,
+  "actions": [
+   "acquire",
+   "mask",
+   "reconstruct",
+   "report",
+   "acquire",
+   "mask",
+   "reconstruct",
+   "report",
+   "acquire",
+   "mask",
+   "reconstruct",
+   "report"
+  ],
+  "merkle_root_matches": true,
+  "labels": [
+   "gap",
+   "inferred",
+   "observed"
+  ]
+ }
+}

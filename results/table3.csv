@@ -1,0 +1,28 @@
+Tier,Method,E1 NRMSE,E1 CRPS,E2 NRMSE,E2 CRPS,E3 NRMSE,E3 CRPS,E3 accuracy (AF),E3 R (AF),E3 FIR (AF),Coverage E1/E2/E3
+R0,Complete evidence,–,–,–,–,–,–,0.311,1 (def.),–,–
+R0,Degraded (zero fill),–,–,–,–,–,–,0.228,0 (def.),–,–
+R0,"Native NaN, LightGBM",–,–,–,–,–,–,0.036,-2.31,–,–
+R0,"Native NaN, indicator LR",–,–,–,–,–,–,0.165,-0.76,–,–
+R1,Mean,1.506,0.632,1.159,0.675,0.712,0.242,0.273,0.54,0.168,–
+R1,Median,1.576,0.567,1.194,0.662,0.740,0.177,0.270,0.50,0.185,–
+R1,kNN,1.416,0.494,0.797,0.245,0.669,0.170,0.278,0.60,0.133,–
+R1,MICE,1.411,0.535,1.125,0.497,0.969,0.537,0.278,0.60,0.194,0.78/0.61/–
+R1,MissForest,1.430,0.533,1.078,0.575,–,–,–,–,–,–
+R1,LOCF,1.577,0.398,–,–,–,–,–,–,–,–
+R1,Interpolation,1.440,0.375,–,–,–,–,–,–,–,–
+R2,DAE,1.426,0.588,0.818,0.305,0.654,0.204,0.292,0.77,0.140,0.20/0.42/0.48
+R2,GAIN,1.676,0.703,1.183,0.569,1.229,0.696,0.264,0.43,0.198,0.53/0.65/0.20
+R2,MIWAE,3.462,1.455,1.366,0.428,0.928,0.432,0.280,0.62,0.184,0.43/0.26/0.07
+R2,not-MIWAE,2.274,0.741,1.327,0.432,0.960,0.451,0.273,0.54,0.188,0.44/0.26/0.07
+P,EvidenceDiff-Mal,1.317 (0.807–1.740),0.361 (0.275–0.449),0.859 (0.805–0.911),0.241 (0.225–0.258),0.722 (0.681–0.767),0.178 (0.170–0.187),0.284 (0.228–0.341),0.67,0.153,0.89/0.88/0.91
+,"EvidenceDiff-Mal vs best baseline: change, % (best baseline; P)",-6.7 (MICE; 0.008),-3.7 (Interpolation; 0.567),+7.7 (kNN; 0.002),-1.5 (kNN; 0.214),+10.5 (DAE; 0.002),+5.0 (kNN; 0.002),-0.008 (DAE; 0.033),,,
+Ablation,No mask-type embedding [E1],+0.3% (P = 0.289),+9.1% (P = 3.25e-05),,,,,,,,
+Ablation,No mask-type embedding [E2],,,+2.5% (P = 0.0831),+27.0% (P = 4.66e-10),,,,,,
+Ablation,No mask-type embedding [E3],,,,,+7.0% (P = 0.00119),+10.4% (P = 2.23e-05),,,,
+Ablation,No neighbouring windows [E1],+7.4% (P = 0.000343),+11.7% (P = 8.47e-05),,,,,,,,
+Ablation,Technique held out of training [E1],+1.3% (P = 0.288),+2.4% (P = 0.0701),,,,,,,,
+Ablation,Technique held out of training [E2],,,-1.9% (P = 0.168),+2.3% (P = 0.0822),,,,,,
+Ablation,Technique held out of training [E3],,,,,-0.4% (P = 0.562),+0.0% (P = 0.838),,,,
+Ablation,ε- instead of v-prediction [E2],,,+10.2% (P = 0.000977),+21.4% (P = 0.000977),,,,,,
+Ablation,ε- instead of v-prediction [E3],,,,,+531.2% (P = 0.000977),+921.0% (P = 0.000977),,,,
+Ablation,No discrete-support layer (seed 0) [E3],,,,,+1.1% (P = 0.00434),+69.6% (P = 2.38e-07),+0.002 (all),,,

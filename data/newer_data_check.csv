@@ -1,0 +1,8 @@
+candidate,where found,checked,decision,reason
+AF-007,Zenodo record (April 2026),2026-11-28,not adopted,A single log-clearance case; adds no coverage beyond the D1 replays and cannot support a split
+COMISET,Data in Brief (2025),2026-11-28,not adopted (reconsider at S6),No documented anti-forensic activity; D3 already provides the cross-source host-telemetry test
+Windows-APT 2025,Mendeley Data (version 4; July 2026),2026-11-28,not adopted at S4,Re-examine in the S6 comparative-analysis web pass before any use
+DEDALE,public dataset (63 GB packed),2026-11-28,not adopted,Too large for the 31 GB workspace disk and the 7.8 GB RAM budget
+arXiv:2606.18190,arXiv preprint (2026),2026-11-28,not adopted,Preprint without a peer-reviewed dataset record; outside the sourcing rules
+O1 EMBER2024,Hugging Face (KDD 2025),2026-11-28,deferred to S5,Host reachable at S4 (probe); optional static track only if the S5 compute budget allows
+O2 EVTX-ATTACK-SAMPLES,git proxy (no licence file),2026-11-28,not used at S4,D3 already contains native log-destroying actions for external validation; analyse in place only if needed

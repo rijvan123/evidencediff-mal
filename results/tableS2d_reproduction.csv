@@ -1,0 +1,20 @@
+Modality,Method,Seed,Training details,Parameters,Training time (s)
+E1,GAIN (original code),seed0,iterations used 2000 of 10000; non-finite at 2166; hidden width 89; alpha 100; hint 0.9; batch 128,"63,902",22.3
+E1,GAIN (original code),seed1,iterations used 1450 of 10000; non-finite at 2077; hidden width 89; alpha 100; hint 0.9; batch 128,"63,902",15.7
+E1,GAIN (original code),seed2,iterations used 1850 of 10000; non-finite at 2066; hidden width 89; alpha 100; hint 0.9; batch 128,"63,902",23.5
+E1,MIWAE (original code),seed0,"5 epochs (14,365 steps), batch 64, K = 20 importance samples in training, L = 500 for imputation, latent 10, hidden 128","82,975",283.1
+E1,MIWAE (original code),seed1,"5 epochs (14,365 steps), batch 64, K = 20 importance samples in training, L = 500 for imputation, latent 10, hidden 128","82,975",281.6
+E1,MIWAE (original code),seed2,"5 epochs (14,365 steps), batch 64, K = 20 importance samples in training, L = 500 for imputation, latent 10, hidden 128","82,975",308.7
+E2,GAIN (original code),seed0,iterations used 7450 of 10000; non-finite at 7551; hidden width 55; alpha 100; hint 0.9; batch 128,"24,530",90.4
+E2,GAIN (original code),seed1,iterations used 4000 of 10000; non-finite at 4205; hidden width 55; alpha 100; hint 0.9; batch 128,"24,530",56.3
+E2,GAIN (original code),seed2,iterations used 5050 of 10000; non-finite at 5131; hidden width 55; alpha 100; hint 0.9; batch 128,"24,530",64.3
+E2,MIWAE (original code),seed0,"4 epochs (18,180 steps), batch 64, K = 20 importance samples in training, L = 500 for imputation, latent 10, hidden 128","65,465",551.8
+E2,MIWAE (original code),seed1,"4 epochs (18,180 steps), batch 64, K = 20 importance samples in training, L = 500 for imputation, latent 10, hidden 128","65,465",454.1
+E2,MIWAE (original code),seed2,"4 epochs (18,180 steps), batch 64, K = 20 importance samples in training, L = 500 for imputation, latent 10, hidden 128","65,465",403.2
+E2,CSDI (original code),seed0,"20,000 iterations, batch 16, 32 channels, 2 residual layers, 50 diffusion steps, target strategy mix","104,657",1382.7
+E3,GAIN (original code),seed0,iterations used 50 of 2000; non-finite at 70; hidden width 2381; alpha 100; hint 0.9; batch 128,"45,367,574",64.4
+E3,GAIN (original code),seed1,iterations used 50 of 2000; non-finite at 70; hidden width 2381; alpha 100; hint 0.9; batch 128,"45,367,574",40.0
+E3,GAIN (original code),seed2,iterations used 50 of 2000; non-finite at 84; hidden width 2381; alpha 100; hint 0.9; batch 128,"45,367,574",46.6
+E3,MIWAE (original code),seed0,"2 epochs (812 steps), batch 64, K = 20 importance samples in training, L = 200 for imputation, latent 10, hidden 128","1,263,355",566.6
+E3,MIWAE (original code),seed1,"2 epochs (812 steps), batch 64, K = 20 importance samples in training, L = 200 for imputation, latent 10, hidden 128","1,263,355",562.3
+E3,MIWAE (original code),seed2,"2 epochs (812 steps), batch 64, K = 20 importance samples in training, L = 200 for imputation, latent 10, hidden 128","1,263,355",507.1

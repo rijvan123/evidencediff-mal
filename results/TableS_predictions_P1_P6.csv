@@ -1,0 +1,7 @@
+prediction,verdict
+P1,"supported in 1 of 6 modality-rate pairs (MNAR worse than MCAR, Holm P < 0.05): E1 at 10%: degraded 0.563 (MCAR) vs 0.533 (MNAR), Holm P = 1.000; E1 at 50%: degraded 0.545 (MCAR) vs 0.529 (MNAR), Holm P = 1.000; E1 at 90%: degraded 0.545 (MCAR) vs 0.587 (MNAR), Holm P = 1.000; E3 at 10%: degraded 0.257 (MCAR) vs 0.120 (MNAR), Holm P = 0.006; E3 at 50%: degraded 0.018 (MCAR) vs 0.006 (MNAR), Holm P = 1.000; E3 at 90%: degraded 0.012 (MCAR) vs 0.012 (MNAR), Holm P = 1.000"
+P2,"EvidenceDiff-Mal better than the best other method in 0 of 13 technique settings (95% CI above 0), worse in 2, no difference in 11"
+P3,"NRMSE with the redundant context hidden, relative to full context (mean over 3 seeds): E1 mcar_group (other event types) 1.29x; E1 T1685.005 (other channels) 1.00x; E1 T1685.001 (other channels) 1.00x; E2 mcar_group (other plugin groups) 1.53x; E3 mcar_group (other feature groups) 1.03x; E1 Wilcoxon P = 0.0938 over 9 pairs"
+P4,within period: mean coverage 0.905 (range 0.844-0.928) at nominal 0.90; later test period: mean 0.892 (range 0.788-0.927); 8 of 35 settings fall more than 0.02 short
+P5,FIR of accepted findings <= 0.05 in 15 of 17 settings with any acceptance; 18 settings accept nothing (the gate abstains on every record)
+P6,holds for MCAR and technique masks under the matched protocol; value-driven MAR/MNAR masks carry label information by construction (E2) and are read with mask-aware and mask-blind detectors side by side
